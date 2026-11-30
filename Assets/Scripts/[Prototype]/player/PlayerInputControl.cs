@@ -28,8 +28,8 @@ namespace WhisperPrototype
         [SerializeField] private SpineAnimator spineAnimator;
 
         [Header("Audio")]
-        [SerializeField] private AudioData_SO sfxWhisperData;
-        [SerializeField] private AudioData_SO sfxWhisperEndData;
+        [SerializeField] private AudioData_SO sfxBreathIn;
+        [SerializeField] private AudioData_SO sfxBreathOut;
 
         private bool canMove;
         private bool isRecording;
@@ -133,7 +133,7 @@ namespace WhisperPrototype
             spineAnimator.PlayOneShotAnimation(chantStartName, 0, chantName);
 
             PlayerWhisperingEvent.Call_OnPlayerStartWhispering(analyzer);
-            AudioManager.Instance.PlaySFX(sfxWhisperData.name, 0.5f);
+            AudioManager.Instance.PlaySFX(sfxBreathIn.name, 0.5f);
 
             LockMovement();
         }
@@ -147,7 +147,7 @@ namespace WhisperPrototype
             spineAnimator.PlayOneShotAnimation(chantEndName, 0, idleName);
 
             PlayerWhisperingEvent.Call_OnPlayerStopWhispering();
-            AudioManager.Instance.PlaySFX(sfxWhisperEndData.name, 0.5f);
+            AudioManager.Instance.PlaySFX(sfxBreathOut.name, 0.5f);
 
             StartCoroutine(coroutineRecordingCoolDown(recordingTimer >= maxRecordingSec));
         }

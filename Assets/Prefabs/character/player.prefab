@@ -5411,7 +5411,7 @@ SpriteRenderer:
   m_Size: {x: 0.70625, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!1 &6500050492512512407
 GameObject:
@@ -5551,8 +5551,8 @@ MonoBehaviour:
   recordingCoolDown: 0.5
   noteRecorder: {fileID: 4114113893753156519}
   spineAnimator: {fileID: 2962501514580376442}
-  sfxWhisperData: {fileID: 11400000, guid: f746039ae8c774b4c9ff5efc971e8b1e, type: 2}
-  sfxWhisperEndData: {fileID: 11400000, guid: 7e8e325e85b936e49b248e29deedc3dc, type: 2}
+  sfxBreathIn: {fileID: 11400000, guid: f746039ae8c774b4c9ff5efc971e8b1e, type: 2}
+  sfxBreathOut: {fileID: 11400000, guid: 7e8e325e85b936e49b248e29deedc3dc, type: 2}
 --- !u!114 &4674238138423757617
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5601,7 +5601,6 @@ MonoBehaviour:
   recordingState: 0
   recordingSource: {fileID: 7870586669602458367}
   whisperHandler: {fileID: 5194088821656182733}
-  listNotes: 
 --- !u!114 &5194088821656182733
 MonoBehaviour:
   m_ObjectHideFlags: 0

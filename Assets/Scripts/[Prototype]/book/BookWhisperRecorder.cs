@@ -1,5 +1,4 @@
 using System.Collections;
-using System.Threading.Tasks;
 using AudioAnalysis;
 using DG.Tweening;
 using SimpleAudioSystem;
