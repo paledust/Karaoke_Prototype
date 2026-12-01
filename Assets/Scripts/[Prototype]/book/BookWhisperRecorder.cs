@@ -19,31 +19,15 @@ namespace WhisperPrototype.Book
         [Header("Unlock Whisper Audio")]
         [SerializeField] private AudioData_SO sfxWhisperAppear;
 
-        private NoteRecorder playerNoteRecorder;
         private WhisperWordData_SO checkingWhisper;
 
         private const string ANIM_SINGING_BOOL = "IsSinging";
 
-        void Start()
-        {
-            PlayerWhisperingEvent.E_OnPlayerStartWhispering += StartWhisperingHandler;
-            PlayerWhisperingEvent.E_OnPlayerStopWhispering += StopWhisperingHandler;
-         }
-        void OnDestroy()
-        {
-            PlayerWhisperingEvent.E_OnPlayerStartWhispering -= StartWhisperingHandler;
-            PlayerWhisperingEvent.E_OnPlayerStopWhispering -= StopWhisperingHandler;
-        }
         public void CleanUp()
         {
             vfxWhispering.gameObject.SetActive(false);
             whisperRenderer.gameObject.SetActive(false);
             hintTxt.SetActive(false);
-            if(playerNoteRecorder!=null)
-            {
-                playerNoteRecorder.OnNoteMatchingWhisper -= NoteMatchingHandler;
-                playerNoteRecorder = null;
-            }
         }
         public void PrepareForNewWhisper(WhisperWordData_SO newWhisper)
         {
@@ -55,16 +39,12 @@ namespace WhisperPrototype.Book
             perRenderWhisper.dissolveStart = 0;
         }
 
-        void StartWhisperingHandler(AudioAnalyzer playerAnalyzer)
+        public void StartWhisperingHandler()
         {
-            playerNoteRecorder = playerAnalyzer.GetComponent<NoteRecorder>();
-            playerNoteRecorder.OnNoteMatchingWhisper += NoteMatchingHandler;
             maieAnime.SetBool(ANIM_SINGING_BOOL, true);
         }
-        void StopWhisperingHandler()
+        public void StopWhisperingHandler()
         {
-            playerNoteRecorder.OnNoteMatchingWhisper -= NoteMatchingHandler;
-            playerNoteRecorder = null;
             maieAnime.SetBool(ANIM_SINGING_BOOL, false);
         }
         void NoteMatchingHandler(WhisperWordData_SO whisper)

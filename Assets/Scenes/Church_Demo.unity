@@ -26900,6 +26900,10 @@ PrefabInstance:
       propertyPath: m_Sources.Array.data[0].sourceTransform
       value: 
       objectReference: {fileID: 1459066660}
+    - target: {fileID: 7355411898609734557, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
+      propertyPath: recordingKey.m_Name
+      value: Recording Key
+      objectReference: {fileID: 0}
     - target: {fileID: 8029922924063602915, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
       propertyPath: playerInput
       value: 

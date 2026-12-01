@@ -5500,15 +5500,7 @@ MonoBehaviour:
     m_Id: c7d491a0-b606-4b0d-8f50-b57cb951e9a0
     m_Processors: 
     m_Interactions: 
-    m_SingletonActionBindings:
-    - m_Name: 
-      m_Id: 4345c8ad-f129-40e8-a259-6fdc94404594
-      m_Path: <Keyboard>/space
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Recording Key
-      m_Flags: 0
+    m_SingletonActionBindings: []
     m_Flags: 0
   movingKey:
     m_Name: Moving Key

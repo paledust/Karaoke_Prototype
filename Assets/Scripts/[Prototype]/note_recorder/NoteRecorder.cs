@@ -20,9 +20,6 @@ namespace WhisperPrototype
 
         [Header("Recording Source")]
         [SerializeField] private AudioSource recordingSource;
-
-        [Header("Whisper")]
-        [SerializeField] private WhisperHandler whisperHandler;
         
         private string device;
         private float noteMaintainTimer;
@@ -32,7 +29,6 @@ namespace WhisperPrototype
         private List<int> listNotes;
         private AudioAnalyzer audioAnalyzer;
         
-        public event Action<WhisperWordData_SO> OnNoteMatchingWhisper;
         
         void Awake()
         {
@@ -41,7 +37,6 @@ namespace WhisperPrototype
             chantingNote = -1;
         }
 
-        // Update is called once per frame
         void Update()
         {
             if(audioAnalyzer==null)
@@ -129,16 +124,10 @@ namespace WhisperPrototype
             this.audioAnalyzer = null;
 
             if(listNotes!=null && listNotes.Count>0)
-            {
-                var whisper = whisperHandler.DecodeWhisperFromNote(listNotes.ToArray());
-                if(whisper != null)
-                {
-                    whisperHandler.TryCastWhisper(whisper);
-                    OnNoteMatchingWhisper?.Invoke(whisper);
-                }
-            }
+                ConsumeNotes(listNotes);
             listNotes.Clear();
         }
+        protected virtual void ConsumeNotes(List<int> notes){}
         #endregion
 
         #region Debug
