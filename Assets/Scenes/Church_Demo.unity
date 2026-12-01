@@ -7521,8 +7521,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 43a30a1709b966d438ff221f0e45042f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VoiceDebugger
-  audioAnalyzer: {fileID: 2064662690}
-  noteRecorder: {fileID: 2064662699}
+  audioAnalyzer: {fileID: 4640771080587782572}
+  whisperRecorder: {fileID: 4640771080587782573}
   mat: {fileID: 10306, guid: 0000000000000000f000000000000000, type: 0}
 --- !u!1 &600331221
 GameObject:
@@ -25956,17 +25956,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90f6a349d9998ee4ab64ca675268a586, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInput
---- !u!114 &2064662699 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4114113893753156519, guid: 85c5408712dd42f42afa8d5310cbf45d, type: 3}
-  m_PrefabInstance: {fileID: 8374395428249842897}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad01f9269f0036b4a8695408ee2224ce, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NoteRecorder
 --- !u!1 &2090361547
 GameObject:
   m_ObjectHideFlags: 0
@@ -26913,6 +26902,28 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
+--- !u!114 &4640771080587782572 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5610577700472279837, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
+  m_PrefabInstance: {fileID: 4640771080587782571}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 653610243d303fe499e9b9dda4151555, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioAnalysis.AudioAnalyzer
+--- !u!114 &4640771080587782573 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2865957910759933835, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
+  m_PrefabInstance: {fileID: 4640771080587782571}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5042e37a97eddb64ca052e82fbddeb03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WhisperPrototype.Recorder.WhisperRecorder
 --- !u!1001 &5108637137977081058
 PrefabInstance:
   m_ObjectHideFlags: 0

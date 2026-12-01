@@ -2,11 +2,12 @@ using System.Runtime.InteropServices;
 using AudioAnalysis;
 using UnityEngine;
 using WhisperPrototype;
+using WhisperPrototype.Book;
 
 public class VoiceDebugger : MonoBehaviour
 {
     [SerializeField] private AudioAnalyzer audioAnalyzer;
-    [SerializeField] private NoteRecorder noteRecorder;
+    [SerializeField] private BookWhisperRecorder whisperRecorder;
 
     [Header("Draw Line")]
     [SerializeField] private Material mat;
@@ -29,7 +30,7 @@ public class VoiceDebugger : MonoBehaviour
 
     void OnGUI()
     {
-        var notes = noteRecorder.GetNotes();
+        var notes = whisperRecorder.GetNotes();
         if(notes!=null)
         {
             string noteKeys = "";

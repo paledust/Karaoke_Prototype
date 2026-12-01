@@ -18,6 +18,7 @@ namespace AudioAnalysis
         public string m_note {get; private set; } = "unknown";
         public float m_smoothFreq{get; private set; } = 0;
         public int m_smoothRawPitch{get; private set;} = 0;
+        public AudioSource m_targetAudio;
         private readonly static string[] noteNames = { "C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B" };
         
         // Update is called once per frame
@@ -36,7 +37,7 @@ namespace AudioAnalysis
             {
                 sum += samples[i] * samples[i];
             }
-            sum /= (0f+samples.Length);
+            sum /= 0f+samples.Length;
             sum = Mathf.Sqrt(sum);
             m_volumeLevel = sum;
             

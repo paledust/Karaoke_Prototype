@@ -1,71 +1,129 @@
-using System.Collections;
+using System.Collections.Generic;
 using AudioAnalysis;
-using DG.Tweening;
-using SimpleAudioSystem;
 using UnityEngine;
 
 namespace WhisperPrototype.Book
 {
     public class BookWhisperRecorder : MonoBehaviour
     {
-        [SerializeField] private ParticleSystem vfxWhispering;
-        [SerializeField] private SpriteRenderer whisperRenderer;
-        [SerializeField] private PerRenderWhisper perRenderWhisper;
-        [SerializeField] private GameObject hintTxt;
-
-        [Header("Maie Mimic")]
-        [SerializeField] private Animator maieAnime;
-
-        [Header("Unlock Whisper Audio")]
-        [SerializeField] private AudioData_SO sfxWhisperAppear;
-
-        private WhisperWordData_SO checkingWhisper;
-
-        private const string ANIM_SINGING_BOOL = "IsSinging";
-
-        public void CleanUp()
+        private enum NoteRecordingState
         {
-            vfxWhispering.gameObject.SetActive(false);
-            whisperRenderer.gameObject.SetActive(false);
-            hintTxt.SetActive(false);
+            Pending = 0,
+            Recording = 1,
         }
-        public void PrepareForNewWhisper(WhisperWordData_SO newWhisper)
+        [SerializeField] private AudioAnalyzer audioAnalyzer;
+        [SerializeField] private float volumeGate;
+        [SerializeField] private float sampleRate;
+        [SerializeField] private float maxSilenceTolerence;
+        [SerializeField, ShowOnly] private NoteRecordingState recordingState;
+
+        private AudioSource recordingSource;
+        private string device;
+        private float noteMaintainTimer;
+        private float silenceTimer;
+        private int chantingNote;
+        private List<int> listNotes;
+        
+        
+        void Awake()
         {
-            vfxWhispering.gameObject.SetActive(true);
-            whisperRenderer.gameObject.SetActive(true);
-            hintTxt.SetActive(true);
-            checkingWhisper = newWhisper;
-            whisperRenderer.sprite = newWhisper.GetIcon();
-            perRenderWhisper.dissolveStart = 0;
+            listNotes = new List<int>();
+            recordingState = NoteRecordingState.Pending;
+            recordingSource = audioAnalyzer.m_targetAudio;
+            chantingNote = -1;
         }
 
-        public void StartWhisperingHandler()
+        void Update()
         {
-            maieAnime.SetBool(ANIM_SINGING_BOOL, true);
-        }
-        public void StopWhisperingHandler()
-        {
-            maieAnime.SetBool(ANIM_SINGING_BOOL, false);
-        }
-        void NoteMatchingHandler(WhisperWordData_SO whisper)
-        {
-            if(whisper != null && whisper == checkingWhisper)
+            if(audioAnalyzer==null)
+                return;
+            switch(recordingState)
             {
-                perRenderWhisper.dissolveStart = 0;
-                AudioManager.Instance.PlaySFX(sfxWhisperAppear.name, 1);
-                DOTween.To(()=>perRenderWhisper.dissolveStart, x=>perRenderWhisper.dissolveStart = x, 1, 3f)
-                        .SetEase(Ease.OutQuad)
-                        .OnComplete(()=>StartCoroutine(coroutineFinishLearning()));
+                case NoteRecordingState.Pending:
+                    if(audioAnalyzer.m_volumeLevel > volumeGate)
+                    {
+                        // Enter Note Recording
+                        recordingState = NoteRecordingState.Recording;
+                        noteMaintainTimer = 0;
+                        chantingNote = -1;
+
+                        return;
+                    }
+                    return;
+                case NoteRecordingState.Recording:
+                    if(audioAnalyzer == null)
+                    {
+                        recordingState = NoteRecordingState.Pending;
+                        noteMaintainTimer = 0;
+                        chantingNote = -1;
+
+                        return;
+                    }
+                    if(chantingNote!=PitchToNote())
+                    {
+                        noteMaintainTimer = 0;
+                        chantingNote = PitchToNote();
+                    }
+                    else
+                    {
+                        noteMaintainTimer += Time.deltaTime;
+                        if(noteMaintainTimer >= 1f/sampleRate)
+                        {
+                            listNotes.Add(chantingNote);
+                        }
+                    }
+
+                    if(audioAnalyzer.m_volumeLevel < volumeGate)
+                    {
+                        silenceTimer += Time.deltaTime;
+                        chantingNote = -1;
+                        if(silenceTimer > maxSilenceTolerence)
+                        {
+                            recordingState = NoteRecordingState.Pending;
+                            chantingNote = -1;
+                            return;
+                        }
+                    }
+                    else
+                    {
+                        silenceTimer = 0;
+                    }
+
+                    return;
             }
         }
-        IEnumerator coroutineFinishLearning()
+
+        #region Recording
+        int PitchToNote() => WhisperingManager.GetValidatePitchIndex(audioAnalyzer.m_smoothRawPitch);
+        public void StartRecording()
         {
-            WhisperingManager.UnlockWhisper(checkingWhisper);
-            yield return new WaitForSeconds(0.5f);
-            yield return GetComponent<BookOfWhisper>().CloseBook();
-            yield return new WaitForSeconds(0.5f);
-            PlayerWhisperingEvent.Call_OnPlayerEndLeanredNewWhisper(checkingWhisper);
-            checkingWhisper = null;
+            recordingSource.Stop();
+            var recordingClip = RecordManager.Instance.BeginRecording(5);
+            while (!(Microphone.GetPosition(device) > 0.02f)) {}
+            recordingSource.clip = recordingClip;
+            recordingSource.loop = true;
+            recordingSource.Play();
+
+            // Reset State
+            if(recordingState != NoteRecordingState.Pending)
+                recordingState = NoteRecordingState.Pending;
         }
+        public void StopRecording()
+        {
+            recordingSource.Stop();
+            RecordManager.Instance.StopRecording();
+
+            this.audioAnalyzer = null;
+
+            if(listNotes!=null && listNotes.Count>0)
+                ConsumeNotes(listNotes);
+            listNotes.Clear();
+        }
+        protected virtual void ConsumeNotes(List<int> notes){}
+        #endregion
+
+        #region Debug
+        public List<int> GetNotes()=>listNotes;
+        #endregion
     }
 }

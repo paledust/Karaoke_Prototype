@@ -120,8 +120,9 @@ GameObject:
   - component: {fileID: 4556651302512858017}
   - component: {fileID: 8029922924063602915}
   - component: {fileID: 4548929727339372791}
+  - component: {fileID: 2865957910759933835}
   - component: {fileID: 7355411898609734557}
-  - component: {fileID: 7714864850346259338}
+  - component: {fileID: 5610577700472279837}
   - component: {fileID: 5677756598036695349}
   m_Layer: 0
   m_Name: book_whisper
@@ -222,6 +223,23 @@ MonoBehaviour:
   hintTxt: {fileID: 2065447069813902031}
   maieAnime: {fileID: 1491432818689702186}
   sfxWhisperAppear: {fileID: 11400000, guid: f75ed1bd6e10eb84aa1f06ededc8178c, type: 2}
+--- !u!114 &2865957910759933835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399147776319813098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5042e37a97eddb64ca052e82fbddeb03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WhisperPrototype.Recorder.WhisperRecorder
+  audioAnalyzer: {fileID: 5610577700472279837}
+  volumeGate: 0.05
+  sampleRate: 2.7
+  maxSilenceTolerence: 0.2
+  recordingState: 0
 --- !u!114 &7355411898609734557
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -251,8 +269,9 @@ MonoBehaviour:
       m_Action: Recording Key
       m_Flags: 0
     m_Flags: 0
-  bookWhisperRecorder: {fileID: 4548929727339372791}
---- !u!114 &7714864850346259338
+  bookWhisperDisplayer: {fileID: 0}
+  bookWhisperRecorder: {fileID: 0}
+--- !u!114 &5610577700472279837
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -261,15 +280,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 399147776319813098}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad01f9269f0036b4a8695408ee2224ce, type: 3}
+  m_Script: {fileID: 11500000, guid: 653610243d303fe499e9b9dda4151555, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NoteRecorder
-  volumeGate: 0.05
-  volumeTolerance: 0.002
-  noteSampleMinGate: 0.3
-  silenceGate: 0.5
-  recordingState: 0
-  recordingSource: {fileID: 2423719132458258595}
+  m_EditorClassIdentifier: Assembly-CSharp::AudioAnalysis.AudioAnalyzer
+  targetAudio: {fileID: 2423719132458258595}
+  smoothDamp: 1
+  m_targetAudio: {fileID: 0}
 --- !u!111 &5677756598036695349
 Animation:
   m_ObjectHideFlags: 0

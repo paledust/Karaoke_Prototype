@@ -5,7 +5,7 @@ namespace WhisperPrototype.Book
 {
     public class BookOfWhisper : MonoBehaviour
     {
-        [SerializeField] private BookWhisperRecorder whisperRecorder;
+        [SerializeField] private BookWhisperDisplayer whisperRecorder;
         [SerializeField] private PlayerInputControl playerInput;     
 
         [Header("Book Open")]
