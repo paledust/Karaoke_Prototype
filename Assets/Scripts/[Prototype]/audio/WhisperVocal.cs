@@ -1,23 +1,25 @@
+using System;
 using UnityEngine;
 using CoroutineUtil;
+using System.Collections;
+
+using Random = UnityEngine.Random;
 
 namespace WhisperPrototype
 {
-    using System.Collections;
-    using AudioAnalysis;
     using Book;
-    using SimpleAudioSystem;
+    using DialogueDemo;
 
     public class WhisperVocal : MonoBehaviour
     {
-        [SerializeField] private float speekSpeed;
-        [SerializeField] private float noteDuration;
-        [SerializeField] private AudioData_SO vocalData;
+        [SerializeField] private VocalConfig_SO vocalConfig;
         [SerializeField] private AudioSource vocalSource;
+        [SerializeField] private bool isPredictable;
+        [SerializeField] private float readInsert;
+        [SerializeField] private Vector2Int noteRange;
 
         private CoroutineExcuter noteVocaler;
-        private bool isVocaling;
-        private float vocalTimer;
+
         void Awake()
         {
             noteVocaler = new CoroutineExcuter(this);
@@ -25,18 +27,6 @@ namespace WhisperPrototype
         void Start()
         {
             BookEvent.E_OnBookRecordDone += VocalNoteHandler;
-        }
-        void Update()
-        {
-            if(isVocaling)
-            {
-                vocalTimer += Time.deltaTime * speekSpeed;
-                if(vocalTimer>=1)
-                {
-                    vocalTimer = 0;
-                    AudioManager.Instance.PlaySFX(vocalSource, vocalData.name, 1);
-                }
-            }
         }
         void OnDestroy()
         {
@@ -46,19 +36,64 @@ namespace WhisperPrototype
         void VocalNoteHandler(int[] notes)
         {
             noteVocaler.Abort();
-            noteVocaler.Excute(coroutineNoteVocal(notes));
+            noteVocaler.Excute(coroutinePlayDialogue(notes, vocalConfig, null));
         }
-        IEnumerator coroutineNoteVocal(int[] notes)
+
+        IEnumerator coroutinePlayDialogue(int[] notes, VocalConfig_SO config, Action callBack)
         {
-            isVocaling = true;
-            float REF_FREQ = AudioAnalyzer.RawNoteToFreq(41);
-            foreach(var note in notes)
+            int noteFront = 0;
+
+            AudioClip[] clips = config.dialogueClips;
+            Vector2 pitchRange = config.pitchRange;
+            int noteStack = 0;
+            char lastNote = ' ';
+
+            for(int i=0; i<notes.Length; i++)
             {
-                vocalSource.pitch = Mathf.Clamp(AudioAnalyzer.RawNoteToFreq(note)/REF_FREQ, 0.8f, 1.5f);
-                yield return new WaitForSeconds(noteDuration);
+                //Letter check
+                var note = notes[i].ToString()[0];
+                lastNote = note;
+                if(note!='0')
+                {
+                    if(noteFront % config.playStep == 0)
+                    {
+                        //Vocal Logic
+                        if(config.stopAudioSource)
+                            vocalSource.Stop();
+                        
+                        AudioClip clip = null;
+                        float pitch = 1;
+
+                        //Mirroring letters to pitch and beep
+                        if(isPredictable)
+                        {
+                            int hashCode = note.GetHashCode();
+                            if(note == lastNote)
+                            {
+                                noteStack ++;
+                                clip = clips[(hashCode + noteStack*1263) % clips.Length];
+                            }
+                            else
+                            {
+                                noteStack = 0;
+                                clip = clips[hashCode % clips.Length];
+                            }
+
+                            pitch = Mathf.Lerp(pitchRange.x, pitchRange.y, (notes[i] - noteRange.x+0f)/(0f+noteRange.y-noteRange.x));
+                        }
+                        else
+                        {
+                            pitch = pitchRange.GetRndValueWithinRange();
+                            clip = clips[Random.Range(0, clips.Length)];
+                        }
+                        vocalSource.pitch = pitch;
+                        vocalSource.PlayOneShot(clip);
+                    }
+                }
+                noteFront ++;
+                yield return new WaitForSeconds(readInsert);
             }
-            isVocaling = false;
-            yield return null;
+            callBack?.Invoke();
         }
     }
 }

@@ -124,7 +124,6 @@ GameObject:
   - component: {fileID: 7355411898609734557}
   - component: {fileID: 5610577700472279837}
   - component: {fileID: 5677756598036695349}
-  - component: {fileID: 8472901561155805166}
   m_Layer: 0
   m_Name: book_whisper
   m_TagString: Untagged
@@ -239,7 +238,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WhisperPrototype.Recorder.WhisperRecorder
   audioAnalyzer: {fileID: 5610577700472279837}
   volumeGate: 0.05
-  sampleRate: 4
+  sampleRate: 10
   maxSilenceTolerence: 0.2
   recordingState: 0
 --- !u!114 &7355411898609734557
@@ -304,22 +303,6 @@ Animation:
   m_AnimatePhysics: 0
   m_UpdateMode: 0
   m_CullingType: 0
---- !u!114 &8472901561155805166
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 399147776319813098}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1dc7733043d3a744db8f6221265aaa47, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WhisperPrototype.WhisperVocal
-  speekSpeed: 7
-  noteDuration: 0.25
-  vocalData: {fileID: 11400000, guid: 9db7e0220ece68641b35e7702bdc9917, type: 2}
-  vocalSource: {fileID: 1991392549082507057}
 --- !u!1 &702994004766979449
 GameObject:
   m_ObjectHideFlags: 0

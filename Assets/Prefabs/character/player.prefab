@@ -5431,6 +5431,7 @@ GameObject:
   - component: {fileID: 6848188319460006214}
   - component: {fileID: 4872709882631541574}
   - component: {fileID: 8888369936909420584}
+  - component: {fileID: 3930621736808734568}
   m_Layer: 0
   m_Name: player
   m_TagString: Player
@@ -5592,7 +5593,6 @@ MonoBehaviour:
   silenceGate: 0.5
   recordingState: 0
   recordingSource: {fileID: 7870586669602458367}
-  whisperHandler: {fileID: 5194088821656182733}
 --- !u!114 &5194088821656182733
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5666,6 +5666,23 @@ AudioListener:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6500050492512512407}
   m_Enabled: 1
+--- !u!114 &3930621736808734568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6500050492512512407}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1dc7733043d3a744db8f6221265aaa47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WhisperPrototype.WhisperVocal
+  vocalConfig: {fileID: 11400000, guid: d891eb17b746582429d9a5fdde3033ad, type: 2}
+  vocalSource: {fileID: 8458422110348213840}
+  isPredictable: 1
+  readInsert: 0.08
+  noteRange: {x: 20, y: 50}
 --- !u!1 &6960606090230851618
 GameObject:
   m_ObjectHideFlags: 0
