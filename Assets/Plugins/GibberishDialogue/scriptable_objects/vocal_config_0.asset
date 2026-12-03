@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aed5c53d2137cb5439799345a666ed09, type: 3}
+  m_Name: vocal_config_0
+  m_EditorClassIdentifier: Assembly-CSharp-firstpass::DialogueDemo.VocalConfig_SO
+  vocalID: 0
+  dialogueClips:
+  - {fileID: 8300000, guid: 9742e1a37de75474f88e11179b841115, type: 3}
+  - {fileID: 8300000, guid: 02df25240932ff845aa779f7e10cfa4b, type: 3}
+  - {fileID: 8300000, guid: 86c21c1964e73e74aa6c3fe73da51a22, type: 3}
+  - {fileID: 8300000, guid: 7b85775c3707a6a4b863f61bb920a97a, type: 3}
+  - {fileID: 8300000, guid: ca3a803d25956ff4582d429efdd1c382, type: 3}
+  - {fileID: 8300000, guid: ce101063703b36042a1677f4aa7f5d05, type: 3}
+  - {fileID: 8300000, guid: 205f5238010818f43b1c6106ce7be9b8, type: 3}
+  - {fileID: 8300000, guid: 92562bfd85e36dd4aabc204f87d5dd0a, type: 3}
+  playStep: 2
+  pitchRange: {x: 0.8, y: 1.3}
+  stopAudioSource: 1

@@ -18,7 +18,7 @@ namespace AudioAnalysis
         public string m_note {get; private set; } = "unknown";
         public float m_smoothFreq{get; private set; } = 0;
         public int m_smoothRawPitch{get; private set;} = 0;
-        public AudioSource m_targetAudio;
+        public AudioSource m_targetAudio => targetAudio;
         private readonly static string[] noteNames = { "C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B" };
         
         // Update is called once per frame
@@ -63,6 +63,12 @@ namespace AudioAnalysis
         }
 
         public static float FreqToNoteValue(float freq) => 57.0f + 12.0f * Mathf.Log10(freq / 440.0f) / Mathf.Log10(2.0f);
+        public static float RawNoteToFreq(int rawPitchNote)
+        {
+            float refValue = Mathf.Log10(2f);
+            int startNote = rawPitchNote;
+            return Mathf.Pow(10, (startNote - 57) * refValue / 12.0f) * 440f;
+        }
         public static Vector2 GetFreqRange(int noteLevel, int octave, int levelRange)
         {
             float refValue = Mathf.Log10(2f);

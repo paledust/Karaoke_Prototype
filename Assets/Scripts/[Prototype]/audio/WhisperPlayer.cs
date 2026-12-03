@@ -24,7 +24,7 @@ namespace WhisperPrototype
         
         IEnumerator coroutineCountDown()
         {
-            float delay = playingIntersect.GetRndValueInVector2Range();
+            float delay = playingIntersect.GetRndValueWithinRange();
             yield return new WaitForSeconds(delay);
             AudioManager.Instance.PlaySFX(playingSource, whisperAudio.name, 1);
             player.Excute(coroutineCountDown());

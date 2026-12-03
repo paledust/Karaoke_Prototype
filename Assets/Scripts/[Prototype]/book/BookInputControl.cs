@@ -6,8 +6,7 @@ namespace WhisperPrototype.Book
     public class BookInputControl : MonoBehaviour
     {
         [SerializeField] private InputAction recordingKey;
-        [SerializeField] private BookWhisperDisplayer bookWhisperDisplayer;
-        [SerializeField] private BookWhisperRecorder bookWhisperRecorder;
+        [SerializeField] private BookOfWhisper bookOfWhisper;
 
         private bool isRecording = false;
         void Awake()
@@ -35,16 +34,14 @@ namespace WhisperPrototype.Book
             if(isRecording)
                 return;
             isRecording = true;
-            bookWhisperDisplayer.StartWhisperingHandler();
-            bookWhisperRecorder.StartRecording();
+            bookOfWhisper.StartBookRecording();
         }
         void OnBookStopRecording(InputAction.CallbackContext context)
         {
             if(!isRecording)
                 return;
             isRecording = false;
-            bookWhisperDisplayer.StopWhisperingHandler();
-            bookWhisperRecorder.StopRecording();
+            bookOfWhisper.StopBookRecording();
         }
         #endregion
     }

@@ -5,8 +5,9 @@ namespace WhisperPrototype.Book
 {
     public class BookOfWhisper : MonoBehaviour
     {
-        [SerializeField] private BookWhisperDisplayer whisperRecorder;
-        [SerializeField] private PlayerInputControl playerInput;     
+        [SerializeField] private PlayerInputControl playerInput;
+        [SerializeField] private BookWhisperDisplayer bookWhisperDisplayer;
+        [SerializeField] private BookWhisperRecorder bookWhisperRecorder;
 
         [Header("Book Open")]
         [SerializeField] private Animation animeBook;
@@ -19,9 +20,9 @@ namespace WhisperPrototype.Book
             animeBook.Play(ANIME_OPEN_KEY);
 
             bool isLearningWhisper = newWhisper!=null;
-            whisperRecorder.CleanUp();
+            bookWhisperDisplayer.CleanUp();
             if(isLearningWhisper)
-                whisperRecorder.PrepareForNewWhisper(newWhisper);
+                bookWhisperDisplayer.PrepareForNewWhisper(newWhisper);
             
             playerInput.LockMovement();
             await UniTask.WaitForSeconds(animeBook[ANIME_OPEN_KEY].length);
@@ -31,8 +32,19 @@ namespace WhisperPrototype.Book
             animeBook.Play(ANIME_CLOSE_KEY);
             await UniTask.WaitForSeconds(animeBook[ANIME_CLOSE_KEY].length);
             gameObject.SetActive(false);
-            whisperRecorder.CleanUp();
+            bookWhisperDisplayer.CleanUp();
             playerInput.UnlockMovement();
+        }
+        public void StartBookRecording()
+        {
+            bookWhisperDisplayer.StartWhisperingHandler();
+            bookWhisperRecorder.StartRecording();
+        }
+        public void StopBookRecording()
+        {
+            bookWhisperDisplayer.StopWhisperingHandler();
+            BookEvent.Call_OnBookRecordDone(bookWhisperRecorder.StopRecording());
+
         }
     }
 }
