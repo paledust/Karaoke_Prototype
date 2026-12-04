@@ -37,14 +37,11 @@ namespace WhisperPrototype.Book
         }
         public void StartBookRecording()
         {
-            bookWhisperDisplayer.StartWhisperingHandler();
             bookWhisperRecorder.StartRecording();
         }
         public void StopBookRecording()
         {
-            bookWhisperDisplayer.StopWhisperingHandler();
             BookEvent.Call_OnBookRecordDone(bookWhisperRecorder.StopRecording());
-
         }
     }
 }

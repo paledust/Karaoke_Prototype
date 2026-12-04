@@ -17,6 +17,7 @@ namespace WhisperPrototype
         [SerializeField] private bool isPredictable;
         [SerializeField] private float readInsert;
         [SerializeField] private Vector2Int noteRange;
+        [SerializeField, Range(0, 1)] private float volumeScale;
 
         private CoroutineExcuter noteVocaler;
 
@@ -52,7 +53,7 @@ namespace WhisperPrototype
             {
                 //Letter check
                 var note = notes[i].ToString()[0];
-                lastNote = note;
+
                 if(note!='0')
                 {
                     if(noteFront % config.playStep == 0)
@@ -87,10 +88,11 @@ namespace WhisperPrototype
                             clip = clips[Random.Range(0, clips.Length)];
                         }
                         vocalSource.pitch = pitch;
-                        vocalSource.PlayOneShot(clip);
+                        vocalSource.PlayOneShot(clip, volumeScale);
                     }
                 }
                 noteFront ++;
+                lastNote = note;
                 yield return new WaitForSeconds(readInsert);
             }
             callBack?.Invoke();

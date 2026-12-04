@@ -1,5 +1,6 @@
 using System.Collections;
 using DG.Tweening;
+using Febucci.UI;
 using SimpleAudioSystem;
 using UnityEngine;
 
@@ -12,15 +13,10 @@ namespace WhisperPrototype.Book
         [SerializeField] private PerRenderWhisper perRenderWhisper;
         [SerializeField] private GameObject hintTxt;
 
-        [Header("Maie Mimic")]
-        [SerializeField] private Animator maieAnime;
-
         [Header("Unlock Whisper Audio")]
         [SerializeField] private AudioData_SO sfxWhisperAppear;
 
         private WhisperWordData_SO checkingWhisper;
-
-        private const string ANIM_SINGING_BOOL = "IsSinging";
 
         public void CleanUp()
         {
@@ -38,14 +34,6 @@ namespace WhisperPrototype.Book
             perRenderWhisper.dissolveStart = 0;
         }
 
-        public void StartWhisperingHandler()
-        {
-            maieAnime.SetBool(ANIM_SINGING_BOOL, true);
-        }
-        public void StopWhisperingHandler()
-        {
-            maieAnime.SetBool(ANIM_SINGING_BOOL, false);
-        }
         void NoteMatchingHandler(WhisperWordData_SO whisper)
         {
             if(whisper != null && whisper == checkingWhisper)

@@ -1,4 +1,5 @@
 ﻿<Solution>
+  <Project Path="Febucci.TextAnimator.Runtime.csproj" />
   <Project Path="AmplifyShaderEditor.csproj" />
   <Project Path="spine-unity-examples.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
@@ -8,18 +9,23 @@
   <Project Path="spine-csharp.csproj" />
   <Project Path="DevUtil.csproj" />
   <Project Path="spine-unity.csproj" />
+  <Project Path="Febucci.TextAnimator.Editor.csproj" />
   <Project Path="DevBasic.StateMachine.csproj" />
   <Project Path="UniTask.Linq.csproj" />
   <Project Path="DevBasic.Guid.csproj" />
+  <Project Path="Febucci.Attributes.Editor.csproj" />
   <Project Path="UniTask.csproj" />
   <Project Path="Assembly-CSharp-firstpass.csproj" />
   <Project Path="DevBasic.TextPrinter.csproj" />
   <Project Path="DevBasic.AudioSystem.csproj" />
   <Project Path="DevBasic.GameManager.csproj" />
   <Project Path="DevBasic.SimpleSave.csproj" />
+  <Project Path="Febucci.TextAnimator.TMP.Runtime.csproj" />
   <Project Path="UniTask.DOTween.csproj" />
   <Project Path="spine-unity-examples-editor.csproj" />
+  <Project Path="Febucci.TextAnimator.Demo.Runtime.csproj" />
   <Project Path="DevUtilEditor.csproj" />
+  <Project Path="Febucci.Attributes.Runtime.csproj" />
   <Project Path="DevBasic.CS_Bezier.csproj" />
   <Project Path="DrawExtension.csproj" />
   <Project Path="UniTask.Editor.csproj" />

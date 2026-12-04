@@ -1,5 +1,7 @@
 using System.Collections.Generic;
 using AudioAnalysis;
+using Febucci.UI;
+using TMPro;
 using UnityEngine;
 
 namespace WhisperPrototype.Book
@@ -17,6 +19,10 @@ namespace WhisperPrototype.Book
         [SerializeField] private float maxSilenceTolerence;
         [SerializeField, ShowOnly] private NoteRecordingState recordingState;
 
+        [Header("Text Appear")]
+        [SerializeField] private TextAnimator_TMP txtAnimator;
+        [SerializeField] private TextMeshPro txt;
+
         private AudioSource recordingSource;
         private string device;
         private float recordTimer;
@@ -29,6 +35,16 @@ namespace WhisperPrototype.Book
             listNotes = new List<int>();
             recordingState = NoteRecordingState.Pending;
             recordingSource = audioAnalyzer.m_targetAudio;
+        }
+        void OnEnable()
+        {
+            txtAnimator.maxVisibleCharacters = 0;
+            txt.enabled = false;
+        }
+        void Start()
+        {
+            txtAnimator.maxVisibleCharacters = 0;
+            txt.enabled = false;
         }
 
         void Update()
@@ -47,9 +63,12 @@ namespace WhisperPrototype.Book
                     return;
                 case NoteRecordingState.Recording:
                     recordTimer += Time.deltaTime;
+                    if(!txt.enabled)
+                        txt.enabled = true;
                     if(recordTimer >= 1f/sampleRate)
                     {
                         listNotes.Add(audioAnalyzer.m_smoothRawPitch);
+                        txtAnimator.maxVisibleCharacters ++;
                         recordTimer = 0;
                     }
 
@@ -84,6 +103,8 @@ namespace WhisperPrototype.Book
             // Reset State
             if(recordingState != NoteRecordingState.Pending)
                 recordingState = NoteRecordingState.Pending;
+
+            txtAnimator.maxVisibleCharacters = 0;
         }
         public int[] StopRecording()
         {

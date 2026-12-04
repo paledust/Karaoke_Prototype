@@ -26972,19 +26972,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6221122750795792190, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -10
+      value: -8.610814
       objectReference: {fileID: 0}
     - target: {fileID: 6221122750795792190, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -20
+      value: -19.878462
       objectReference: {fileID: 0}
     - target: {fileID: 6221122750795792190, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.9961947
       objectReference: {fileID: 0}
     - target: {fileID: 6221122750795792190, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0.08715588
       objectReference: {fileID: 0}
     - target: {fileID: 6221122750795792190, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
       propertyPath: m_LocalRotation.y
@@ -27045,7 +27045,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2065447069813902031, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 7061218970111414628, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 32aa9b0987f370c4aaa0b30ab030eef1, type: 3}
 --- !u!114 &4640771080587782572 stripped
 MonoBehaviour:
@@ -27471,6 +27477,14 @@ PrefabInstance:
     - target: {fileID: 6162026335555119271, guid: 85c5408712dd42f42afa8d5310cbf45d, type: 3}
       propertyPath: m_Mesh
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6329121826902611795, guid: 85c5408712dd42f42afa8d5310cbf45d, type: 3}
+      propertyPath: m_Size.x
+      value: 1.438
+      objectReference: {fileID: 0}
+    - target: {fileID: 6329121826902611795, guid: 85c5408712dd42f42afa8d5310cbf45d, type: 3}
+      propertyPath: m_Size.y
+      value: 1.438
       objectReference: {fileID: 0}
     - target: {fileID: 6500050492512512407, guid: 85c5408712dd42f42afa8d5310cbf45d, type: 3}
       propertyPath: m_Name
