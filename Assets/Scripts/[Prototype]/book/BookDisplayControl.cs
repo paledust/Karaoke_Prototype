@@ -6,8 +6,8 @@ namespace WhisperPrototype.Book
     public class BookDisplayControl : MonoBehaviour
     {
         [SerializeField] private InputAction bookSwitchAction;
+        [SerializeField] private PlayerListenHandler listenHandler;
         [SerializeField] private BookOfWhisper book;
-        private bool isBookDisplayed;
 
         void Start()
         {
@@ -24,7 +24,12 @@ namespace WhisperPrototype.Book
             if(!book.gameObject.activeSelf)
             {
                 bookSwitchAction.Disable();
-                // await book.OpenBook();
+                var currentListenable = listenHandler.GetCurrentlistenable();
+                if(currentListenable!=null)
+                    await book.OpenBook(currentListenable.listenedWhisper);
+                else
+                    await book.OpenBook(null);
+                    
                 bookSwitchAction.Enable();
             }
             else

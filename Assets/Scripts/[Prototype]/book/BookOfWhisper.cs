@@ -22,19 +22,25 @@ namespace WhisperPrototype.Book
         public async UniTask OpenBook(WhisperData_SO newWhisper)
         {
             gameObject.SetActive(true);
-            var content = newWhisper.GetPronounce();
-            content = content.Replace(" ", "...");
-            content = content.Replace('.', ' ');
-            text_desc.text = content;
-            text_desc_gold.text = content;
+            if(newWhisper != null)
+            {
+                var content = newWhisper.GetPronounce();
+                content = content.Replace(" ", "...");
+                content = content.Replace('.', ' ');
+                text_desc.text = content;
+                text_desc_gold.text = content;
+
+                bookWhisperDisplayer.CleanUp();
+                bookWhisperDisplayer.PrepareForNewWhisper(newWhisper);
+            }
+            else
+            {
+                bookWhisperDisplayer.CleanUp();
+                text_desc.text = string.Empty;
+                text_desc_gold.text = string.Empty;
+            }
 
             animeBook.Play(ANIME_OPEN_KEY);
-
-            bool isLearningWhisper = newWhisper!=null;
-            bookWhisperDisplayer.CleanUp();
-            if(isLearningWhisper)
-                bookWhisperDisplayer.PrepareForNewWhisper(newWhisper);
-            
             await UniTask.WaitForSeconds(animeBook[ANIME_OPEN_KEY].length);
         }
         public async UniTask CloseBook()

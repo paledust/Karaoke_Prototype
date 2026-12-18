@@ -15,8 +15,7 @@ namespace WhisperPrototype
         [SerializeField] private Renderer actionRenderer;
 
         [Header("Vocal")]
-        [SerializeField] private AudioSource whisperSource;
-        [SerializeField] private WhisperVocal[] whisperVocals;
+        [SerializeField] private WhisperVocal whisperVocals;
 
         [Header("VFX")]
         [SerializeField] private ParticleSystem m_voice;
@@ -48,10 +47,7 @@ namespace WhisperPrototype
                 var whisper = WhisperingManager.GetLearnedWhisper(index);
                 StartCoroutine(coroutineCastWhisper(whisper));
                 PlayerWhisperingEvent.Call_OnPlayerUseWhisperAtIndex(index);
-                foreach(var vocal in whisperVocals)
-                {
-                    vocal.PlayNote(whisper.whisperNotes, whisper.whisperLength);
-                }
+                whisperVocals.PlayNote(whisper.whisperNotes, whisper.whisperLength);
             }
         }
         IEnumerator coroutineCastWhisper(Whisper whisper)
@@ -61,7 +57,6 @@ namespace WhisperPrototype
             actionRenderer.enabled = true;
             m_voice.Play();
 
-            AudioManager.Instance.PlaySFX(whisperSource, whisper.whisperClip, .25f);
             yield return new WaitForSeconds(whisper.whisperLength);
 
             playerAnime.SetBool(ANIM_WHISPER_BOOL, false);

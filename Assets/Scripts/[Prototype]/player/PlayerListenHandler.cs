@@ -25,15 +25,6 @@ namespace WhisperPrototype
             listenable.OnListenableOutOfRange();
             PlayerWhisperingEvent.Call_OnWhisperDetected(false);
         }
-        public WhisperData_SO GetCurrentListeningWhisper()
-        {
-            if(currentListenable!=null)
-            {
-                return currentListenable.listenedWhisper;
-            }
-            else
-                return null;
-        }
         public void CheckCurrentListenable()
         {
             if(currentListenable!=null)
@@ -54,5 +45,6 @@ namespace WhisperPrototype
                 return false;
             }
         }
+        public IListenable GetCurrentlistenable() => currentListenable;
     }
 }
