@@ -10,25 +10,14 @@ namespace WhisperPrototype
         public bool TryCastWhisper(string whisperKey)
         {
             var data = WhisperingManager.FindWhisper(whisperKey);
-            return TryCastWhisper(data);
-        }
-        public bool TryCastWhisper(WhisperData_SO whisper)
-        {
-            if(WhisperingManager.HasLearnedWhisper(whisper))
+            if(WhisperingManager.HasLearnedWhisper(data))
             {
-                var effect = whisper.GetWhisperEffect();
+                var effect = data.GetWhisperEffect();
                 effect.InitializeWhisper(this, castRoot.position, castRadius);
 
                 return true;
             }
             return false;
-        }
-        public void HearingWhisper(WhisperData_SO whisper)
-        {
-            if(!WhisperingManager.HasLearnedWhisper(whisper))
-            {
-                PlayerWhisperingEvent.Call_OnPlayerHearingNewWhisper(whisper);
-            }
         }
     }
 }

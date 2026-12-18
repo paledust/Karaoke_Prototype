@@ -46,7 +46,6 @@ namespace WhisperPrototype.Book
             yield return new WaitForSeconds(0.5f);
             yield return GetComponent<BookOfWhisper>().CloseBook();
             yield return new WaitForSeconds(0.5f);
-            PlayerWhisperingEvent.Call_OnPlayerEndLeanredNewWhisper(checkingWhisper);
             checkingWhisper = null;
         }
     }

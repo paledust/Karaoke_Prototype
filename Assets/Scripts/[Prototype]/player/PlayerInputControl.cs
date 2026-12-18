@@ -173,7 +173,7 @@ namespace WhisperPrototype
                 PlayerWhisperingEvent.Call_OnPlayerStopListen();
                 spineAnimator.PlayOneShotAnimation(chantEndName, 0);   
                 UnlockMovement();
-                await UniTask.WaitForSeconds(1);
+                await UniTask.WaitForSeconds(.75f);
                 playerListenHandler.CheckCurrentListenable();
                 SwitchInput(true);
             }

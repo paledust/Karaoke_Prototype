@@ -9,16 +9,11 @@ namespace WhisperPrototype.Statue
         [SerializeField] private AudioSource statueAudio;
         [SerializeField] private WhisperData_SO whisper;
         [SerializeField] private ParticleSystem vfxWhispering;
-        private GameObject player;
         
         public void PlayWhisper()
         {
             vfxWhispering.Play();
             AudioManager.Instance.PlaySFX(statueAudio, whisper.GetClipKey(), 1);
-            if(player!=null)
-            {
-                player.GetComponent<WhisperHandler>().HearingWhisper(whisper);
-            }
         }
         public void AdjustVolume(float targetVolume, float duration)
         {
@@ -29,20 +24,6 @@ namespace WhisperPrototype.Statue
                 return;
             }
             statueAudio.DOFade(targetVolume, duration);
-        }
-        void OnTriggerEnter(Collider other)
-        {
-            if(other.CompareTag("Player"))
-            {
-                player = other.gameObject;
-            }
-        }
-        void OnTriggerExit(Collider other)
-        {
-            if(other.CompareTag("Player"))
-            {
-                player = null;
-            }
         }
     }
 }
