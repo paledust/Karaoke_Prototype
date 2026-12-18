@@ -59,7 +59,7 @@ AnimationClip:
     - time: 0.8333333
       value: {fileID: 21300000, guid: 2463759090645fc46a65d1d53642cc90, type: 3}
     attribute: m_Sprite
-    path: '#render_group/render'
+    path: '#render_group/render_action'
     classID: 212
     script: {fileID: 0}
     flags: 2
@@ -80,7 +80,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 3999260574
+      path: 1854121627
       attribute: 0
       script: {fileID: 0}
       typeID: 212

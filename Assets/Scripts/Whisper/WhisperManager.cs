@@ -11,14 +11,15 @@ namespace WhisperPrototype
     public class WhisperingManager : Singleton<WhisperingManager>, ISaveable
     {
         [SerializeField, ShowOnly] private string byteGuid = Guid.NewGuid().ToString();
-        [SerializeField] private WhisperWordDataCollection_SO whisperWordsCollection;
+        [SerializeField] private WhisperDataCollection_SO whisperWordsCollection;
         [SerializeField] private VoiceSpectrumData_SO whisperSpectrum;
         [SerializeField] private Vector2 volumeRange;
         [SerializeField] private bool includeDeviation;
         [SerializeField] private int octave;
 
-        private List<WhisperWordData_SO> learnedWhisperData;
+        private List<Whisper> learnedWhisper;
         private Dictionary<string, AudioClip> dictWhisperClip;
+        private Dictionary<string, Whisper> dictWhisper;
 
         public Guid guid => new Guid(byteGuid);
 
@@ -26,31 +27,55 @@ namespace WhisperPrototype
         {
             base.Awake();
             dictWhisperClip = new Dictionary<string, AudioClip>();
-            learnedWhisperData = new List<WhisperWordData_SO>();
+            dictWhisper = new Dictionary<string, Whisper>();
+            learnedWhisper = new List<Whisper>();
         }
 
     #region Save
         public void RestoreState(SaveData state)
         {
-            var learnedWhisperKey = state.learnedWhisper;
-            for(int i=0; i<learnedWhisperKey.Count; i++)
+            var learnedWhispers = state.learnedWhispers;
+            for(int i=0; i<learnedWhispers.Count; i++)
             {
-                var data = whisperWordsCollection.GetDataByKey(learnedWhisperKey[i]);
-                StartCoroutine(coroutineLoadWhisperClip(data.GetKey()));
-                learnedWhisperData.Add(data);
+                var whisperKey = learnedWhispers[i].whisperKey;
+                var data = whisperWordsCollection.GetDataByKey(learnedWhispers[i].whisperKey);
+                Whisper newWhisper = null;
+                StartCoroutine(coroutineLoadWhisperClip(data.GetKey(), clip =>
+                {
+                    dictWhisper.Add(whisperKey, newWhisper = new Whisper(whisperKey, learnedWhispers[i].whisperNotes, clip));
+                }));
+                learnedWhisper.Add(newWhisper);
                 PlayerWhisperingEvent.Call_OnPlayerLearnedNewWhisper(data);
             }
         }
         public void CaptureState(ref SaveData saveData)
         {
-            var saveWhisper = saveData.learnedWhisper;
+            var saveWhisper = saveData.learnedWhispers;
             if(saveWhisper==null)
-                saveWhisper = new List<string>();
-            for(int i=0; i<learnedWhisperData.Count; i++)
+                saveWhisper = new List<WhisperSaveData>();
+            foreach(var kv in dictWhisper)
             {
-                if(!saveWhisper.Contains(learnedWhisperData[i].GetKey()))
-                    saveWhisper.Add(learnedWhisperData[i].GetKey());
+                saveWhisper.Add(new WhisperSaveData(kv.Key, kv.Value.whisperNotes));
             }
+        }
+        public void UnlockWhisper(WhisperData_SO whisperData, int[] notes)
+        {
+            // Instance.learnedWhisperData.Add(whisperData);
+            PlayerWhisperingEvent.Call_OnPlayerLearnedNewWhisper(whisperData);
+
+            var clip = RecordManager.Instance.m_pendingClip;
+
+            //Save Clip to Dictionary
+            Instance.dictWhisperClip[whisperData.GetKey()] = clip;
+            whisperData.AssignClipToPlayerAudioData(clip);
+
+            //Save Clip as .wav file
+            clip = SaveWav.TrimSilence(clip, 0.1f);
+            SaveWav.Save(GetPlayerWhisperClipPath(whisperData.GetKey()), clip);
+
+            //Save to whisper
+            var whisper = new Whisper(whisperData.GetKey(), notes, clip);
+            dictWhisper.TryAdd(whisperData.GetKey(), whisper);
         }
     #endregion
         public static Color GetSpectrumColor(int noteIndex)
@@ -96,27 +121,12 @@ namespace WhisperPrototype
             return noteIndex;
         }
         public static float GetNormalizedVolumeScale(float volume) => (volume - Instance.volumeRange.x)/(Instance.volumeRange.y-Instance.volumeRange.x);
-        public static WhisperWordData_SO GetWhisper(int[] note)=>Instance.whisperWordsCollection.GetWhisperByNote(note);
-        public static WhisperWordData_SO GetLearnedWhisper(int index) => Instance.learnedWhisperData[index];
-        public static bool HasLearnedWhisper(WhisperWordData_SO whisperData)=>Instance.learnedWhisperData.Contains(whisperData);
-        public static bool IsWhisperValidAt(int index) => Instance.learnedWhisperData.Count>index && Instance.learnedWhisperData[index]!=null;
-        public static void UnlockWhisper(WhisperWordData_SO whisperData)
-        {
-            Instance.learnedWhisperData.Add(whisperData);
-            PlayerWhisperingEvent.Call_OnPlayerLearnedNewWhisper(whisperData);
+        public static WhisperData_SO FindWhisper(string whisperKey) => Instance.whisperWordsCollection.GetDataByKey(whisperKey);
+        public static Whisper GetLearnedWhisper(int index) => Instance.learnedWhisper[index];
+        public static bool HasLearnedWhisper(WhisperData_SO whisperData)=>Instance.dictWhisper.ContainsKey(whisperData.GetKey());
+        public static bool IsWhisperValidAt(int index) => Instance.learnedWhisper.Count>index && Instance.learnedWhisper[index]!=null;
 
-            var clip = RecordManager.Instance.m_pendingClip;
-
-            //Save Clip to Dictionary
-            Instance.dictWhisperClip[whisperData.GetKey()] = clip;
-            whisperData.AssignClipToPlayerAudioData(clip);
-
-            //Save Clip as .wav file
-            clip = SaveWav.TrimSilence(clip, 0.1f);
-            SaveWav.Save(GetPlayerWhisperClipPath(whisperData.GetKey()), clip);
-
-        }
-        IEnumerator coroutineLoadWhisperClip(string whisperKey)
+        IEnumerator coroutineLoadWhisperClip(string whisperKey, Action<AudioClip> callback)
         {
             var request = SaveWav.Load(GetPlayerWhisperClipPath(whisperKey));
             yield return request.SendWebRequest();
@@ -129,10 +139,11 @@ namespace WhisperPrototype
                 var clip = DownloadHandlerAudioClip.GetContent(request);
                 dictWhisperClip[whisperKey] = clip;
                 whisperWordsCollection.GetDataByKey(whisperKey).AssignClipToPlayerAudioData(clip);
+                callback?.Invoke(clip);
             }
             else
             {
-                Debug.LogWarning(">>>>");
+                Debug.LogWarning("Clip Loading Failed");
             }
         }
         static string GetPlayerWhisperClipPath(string whisperKey)

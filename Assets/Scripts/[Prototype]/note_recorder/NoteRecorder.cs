@@ -128,9 +128,5 @@ namespace WhisperPrototype
         }
         protected virtual void ConsumeNotes(List<int> notes){}
         #endregion
-
-        #region Debug
-        public List<int> GetNotes()=>listNotes;
-        #endregion
     }
 }

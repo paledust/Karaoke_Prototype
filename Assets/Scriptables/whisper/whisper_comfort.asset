@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: whisper_comfort
   m_EditorClassIdentifier: Assembly-CSharp::WhisperPrototype.WhisperWordData_SO
   key: comfort
-  icon: {fileID: 21300000, guid: 1f2486490dc5e2444a0fa0eba04d2241, type: 3}
-  notes: 0200000004000000
+  whisperPronounce: ah.fe.oo. .ta.te
+  icon: {fileID: 21300000, guid: 46122d2e1ea560b4fba39bc43415f033, type: 3}
   whisperClip: {fileID: 11400000, guid: fac17bcb856602e428978a189be5bc41, type: 2}
   whisperClipPlayer: {fileID: 11400000, guid: d734f18167778804e940f7da8ccaeaa5, type: 2}
   whisperEffectData: {fileID: 11400000, guid: c978634560464764bb830b9ffaee5a3a, type: 2}

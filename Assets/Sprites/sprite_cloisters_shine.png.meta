@@ -1,0 +1,2015 @@
+fileFormatVersion: 2
+guid: 2bdf8f59b28a94647920626ed20421c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8936930272807802345
+    second: sprite_cloisters_shine_0
+  - first:
+      213: 6049298945864954036
+    second: sprite_cloisters_shine_1
+  - first:
+      213: -8666317706640821089
+    second: sprite_cloisters_shine_2
+  - first:
+      213: 7299206560821883938
+    second: sprite_cloisters_shine_3
+  - first:
+      213: -5835917741383778327
+    second: sprite_cloisters_shine_4
+  - first:
+      213: -8044088544554694396
+    second: sprite_cloisters_shine_5
+  - first:
+      213: -6085137269634143910
+    second: sprite_cloisters_shine_6
+  - first:
+      213: 8077001285188622612
+    second: sprite_cloisters_shine_7
+  - first:
+      213: 4016307582228983913
+    second: sprite_cloisters_shine_8
+  - first:
+      213: 6538811486121678851
+    second: sprite_cloisters_shine_9
+  - first:
+      213: 6821404392382858658
+    second: sprite_cloisters_shine_10
+  - first:
+      213: -3730392517265507026
+    second: sprite_cloisters_shine_11
+  - first:
+      213: -7809547283300168540
+    second: sprite_cloisters_shine_12
+  - first:
+      213: 9144332368332651805
+    second: sprite_cloisters_shine_13
+  - first:
+      213: 4280141260153040720
+    second: sprite_cloisters_shine_14
+  - first:
+      213: -5960026802637644068
+    second: sprite_cloisters_shine_15
+  - first:
+      213: 6221337109934494738
+    second: sprite_cloisters_shine_16
+  - first:
+      213: -71727532855514865
+    second: sprite_cloisters_shine_17
+  - first:
+      213: 1792787294292791339
+    second: sprite_cloisters_shine_18
+  - first:
+      213: 2986065272139509179
+    second: sprite_cloisters_shine_19
+  - first:
+      213: 1950588832158149509
+    second: sprite_cloisters_shine_20
+  - first:
+      213: 5785885315424941711
+    second: sprite_cloisters_shine_21
+  - first:
+      213: -1637001744480278731
+    second: sprite_cloisters_shine_22
+  - first:
+      213: 6968953139709944671
+    second: sprite_cloisters_shine_23
+  - first:
+      213: 7744576810375205349
+    second: sprite_cloisters_shine_24
+  - first:
+      213: 6435873871425628109
+    second: sprite_cloisters_shine_25
+  - first:
+      213: -2022677349418415744
+    second: sprite_cloisters_shine_26
+  - first:
+      213: 8747819390215112082
+    second: sprite_cloisters_shine_27
+  - first:
+      213: -7472909374702342712
+    second: sprite_cloisters_shine_28
+  - first:
+      213: -2161525820450790976
+    second: sprite_cloisters_shine_29
+  - first:
+      213: -1074011547374234378
+    second: sprite_cloisters_shine_30
+  - first:
+      213: -2842838937382321485
+    second: sprite_cloisters_shine_31
+  - first:
+      213: 2502613579367082607
+    second: sprite_cloisters_shine_32
+  - first:
+      213: -706473590906685033
+    second: sprite_cloisters_shine_33
+  - first:
+      213: 2367972000098418994
+    second: sprite_cloisters_shine_34
+  - first:
+      213: 611636211230179406
+    second: sprite_cloisters_shine_35
+  - first:
+      213: 3363863039324011294
+    second: sprite_cloisters_shine_36
+  - first:
+      213: -5357064020483451388
+    second: sprite_cloisters_shine_37
+  - first:
+      213: -5601623362454626818
+    second: sprite_cloisters_shine_38
+  - first:
+      213: -5570158843901339375
+    second: sprite_cloisters_shine_39
+  - first:
+      213: 5865331562411503406
+    second: sprite_cloisters_shine_40
+  - first:
+      213: 3320434134839353161
+    second: sprite_cloisters_shine_41
+  - first:
+      213: 4479817380906875725
+    second: sprite_cloisters_shine_42
+  - first:
+      213: 2185231454114393263
+    second: sprite_cloisters_shine_43
+  - first:
+      213: -4240803910726872223
+    second: sprite_cloisters_shine_44
+  - first:
+      213: 1109680136776757408
+    second: sprite_cloisters_shine_45
+  - first:
+      213: 4747149848968351413
+    second: sprite_cloisters_shine_46
+  - first:
+      213: 9169454586232476715
+    second: sprite_cloisters_shine_47
+  - first:
+      213: 3768673798571353896
+    second: sprite_cloisters_shine_48
+  - first:
+      213: 550399794764643465
+    second: sprite_cloisters_shine_49
+  - first:
+      213: -2466859683559026041
+    second: sprite_cloisters_shine_50
+  - first:
+      213: -209778752513154975
+    second: sprite_cloisters_shine_51
+  - first:
+      213: -8962634022605404981
+    second: sprite_cloisters_shine_52
+  - first:
+      213: -4083210829464822000
+    second: sprite_cloisters_shine_53
+  - first:
+      213: -4449158000262097701
+    second: sprite_cloisters_shine_54
+  - first:
+      213: 1945268421934530537
+    second: sprite_cloisters_shine_55
+  - first:
+      213: 4043847629723976229
+    second: sprite_cloisters_shine_56
+  - first:
+      213: -2033805718912659486
+    second: sprite_cloisters_shine_57
+  - first:
+      213: 1338407261474584421
+    second: sprite_cloisters_shine_58
+  - first:
+      213: -4966207551122286252
+    second: sprite_cloisters_shine_59
+  - first:
+      213: -554689710754770252
+    second: sprite_cloisters_shine_60
+  - first:
+      213: -559618856211402753
+    second: sprite_cloisters_shine_61
+  - first:
+      213: 767882367635497235
+    second: sprite_cloisters_shine_62
+  - first:
+      213: 6607606394287837676
+    second: sprite_cloisters_shine_63
+  - first:
+      213: 3250930714381351565
+    second: sprite_cloisters_shine_64
+  - first:
+      213: 3160841867622258190
+    second: sprite_cloisters_shine_65
+  - first:
+      213: 2773231374683207262
+    second: sprite_cloisters_shine_66
+  - first:
+      213: -1128262613921250790
+    second: sprite_cloisters_shine_67
+  - first:
+      213: 2922216485291291490
+    second: sprite_cloisters_shine_68
+  - first:
+      213: -5121423659218629902
+    second: sprite_cloisters_shine_69
+  - first:
+      213: 3987373111561667375
+    second: sprite_cloisters_shine_70
+  - first:
+      213: 4393964853068101527
+    second: sprite_cloisters_shine_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_0
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 579
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a2bda4445a9f380800000000000000
+      internalID: -8936930272807802345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_1
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 560
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0fc68375d63f350800000000000000
+      internalID: 6049298945864954036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_2
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 548
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94fef046fd0bb780800000000000000
+      internalID: -8666317706640821089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_3
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 530
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2243df7b1bdfb4560800000000000000
+      internalID: 7299206560821883938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_4
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 529
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef7b66fbb7a20fa0800000000000000
+      internalID: -5835917741383778327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_5
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 521
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40947009618ad5090800000000000000
+      internalID: -8044088544554694396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_6
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 522
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5967f9c4ef3d8ba0800000000000000
+      internalID: -6085137269634143910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_7
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 517
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4199a0600e5471070800000000000000
+      internalID: 8077001285188622612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_8
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 417
+        width: 71
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960777b777accb730800000000000000
+      internalID: 4016307582228983913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_9
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 510
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308d68b07668eba50800000000000000
+      internalID: 6538811486121678851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_10
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 429
+        width: 14
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5054d472f7aae50800000000000000
+      internalID: 6821404392382858658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_11
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 505
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d3d9f15cbfa3cc0800000000000000
+      internalID: -3730392517265507026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_12
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 430
+        width: 30
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acc6426f1aee9390800000000000000
+      internalID: -7809547283300168540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_13
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 495
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1df29a17d137ee70800000000000000
+      internalID: 9144332368332651805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_14
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 478
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f2ae78ccd166b30800000000000000
+      internalID: 4280141260153040720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_15
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 448
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cded9f8533bb94da0800000000000000
+      internalID: -5960026802637644068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_16
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 467
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214d991b321a65650800000000000000
+      internalID: 6221337109934494738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_17
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 466
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09288b503c210ff0800000000000000
+      internalID: -71727532855514865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_18
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 449
+        width: 30
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20d72aab8241e810800000000000000
+      internalID: 1792787294292791339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_19
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 460
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd610e4b82a07920800000000000000
+      internalID: 2986065272139509179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_20
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 368
+        width: 126
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b61ab4532e11b10800000000000000
+      internalID: 1950588832158149509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_21
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 427
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f867d091a089b4050800000000000000
+      internalID: 5785885315424941711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_22
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 432
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537ee8b26933849e0800000000000000
+      internalID: -1637001744480278731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_23
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 419
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5321cc15f1b6b060800000000000000
+      internalID: 6968953139709944671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_24
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 401
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1542693934a7b60800000000000000
+      internalID: 7744576810375205349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_25
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 379
+        width: 113
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7ea85ff21d05950800000000000000
+      internalID: 6435873871425628109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_26
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 394
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089cfa4daa10ee3e0800000000000000
+      internalID: -2022677349418415744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_27
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 364
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295cb01336f766970800000000000000
+      internalID: 8747819390215112082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_28
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 353
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd2e225484ea4890800000000000000
+      internalID: -7472909374702342712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_29
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 362
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c12233f7b7b002e0800000000000000
+      internalID: -2161525820450790976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_30
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 367
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4571220385811f0800000000000000
+      internalID: -1074011547374234378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_31
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 372
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b28da76c053c88d0800000000000000
+      internalID: -2842838937382321485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_32
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 348
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a6e308ac11bb220800000000000000
+      internalID: 2502613579367082607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_33
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 338
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799ffca130a1236f0800000000000000
+      internalID: -706473590906685033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_34
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 342
+        width: 66
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23100ffecf9bcd020800000000000000
+      internalID: 2367972000098418994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 306
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40042eb4e7fc7800800000000000000
+      internalID: 611636211230179406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_36
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 305
+        width: 49
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b39fb9c97deae20800000000000000
+      internalID: 3363863039324011294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_37
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 306
+        width: 84
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406de0408a2e7a5b0800000000000000
+      internalID: -5357064020483451388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_38
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 301
+        width: 95
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efddc530b390342b0800000000000000
+      internalID: -5601623362454626818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_39
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 303
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11992ce1b02d2b2b0800000000000000
+      internalID: -5570158843901339375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_40
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 302
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fac6beaf7d56150800000000000000
+      internalID: 5865331562411503406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_41
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 247
+        width: 49
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f5e23d04d841e20800000000000000
+      internalID: 3320434134839353161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_42
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 202
+        width: 85
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b339f3c228b2e30800000000000000
+      internalID: 4479817380906875725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_43
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 261
+        width: 68
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: facaf7efd60835e10800000000000000
+      internalID: 2185231454114393263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_44
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 188
+        width: 107
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163990bdf43a525c0800000000000000
+      internalID: -4240803910726872223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_45
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 251
+        width: 75
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0b2ee7430666f00800000000000000
+      internalID: 1109680136776757408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_46
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 239
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bece4bd2a341e140800000000000000
+      internalID: 4747149848968351413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_47
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 164
+        width: 77
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2496744d52704f70800000000000000
+      internalID: 9169454586232476715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_48
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 238
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827ea2e3ad40d4430800000000000000
+      internalID: 3768673798571353896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_49
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 231
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cf46b72b963a700800000000000000
+      internalID: 550399794764643465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_50
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 159
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7825bb21034f3cdd0800000000000000
+      internalID: -2466859683559026041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_51
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 192
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16067070657b61df0800000000000000
+      internalID: -209778752513154975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_52
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 84
+        width: 87
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc446cea7d35e9380800000000000000
+      internalID: -8962634022605404981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_53
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 125
+        width: 38
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f98b662658557c0800000000000000
+      internalID: -4083210829464822000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_54
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 86
+        width: 15
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd45ac41f5a6142c0800000000000000
+      internalID: -4449158000262097701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_55
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 120
+        width: 37
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef3132c25bfefa10800000000000000
+      internalID: 1945268421934530537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_56
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 66
+        width: 91
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522c0877ef1ae1830800000000000000
+      internalID: 4043847629723976229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_57
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 139
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef8d06697876c3e0800000000000000
+      internalID: -2033805718912659486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_58
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 166
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567fef8205af29210800000000000000
+      internalID: 1338407261474584421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_59
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 127
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4595e7a5b8c741bb0800000000000000
+      internalID: -4966207551122286252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_60
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 141
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2d5ed95a85d48f0800000000000000
+      internalID: -554689710754770252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_61
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 100
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffa8e18d95db38f0800000000000000
+      internalID: -559618856211402753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_62
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 92
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3112338e1f018aa00800000000000000
+      internalID: 767882367635497235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_63
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 98
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1502bc10fe2bb50800000000000000
+      internalID: 6607606394287837676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_64
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 64
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a7b14b240ad1d20800000000000000
+      internalID: 3250930714381351565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_65
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 61
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e069ec68ee09ddb20800000000000000
+      internalID: 3160841867622258190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_66
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 46
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56f5f7fd3f7c7620800000000000000
+      internalID: 2773231374683207262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_67
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 81
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12ced3612b9750f0800000000000000
+      internalID: -1128262613921250790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_68
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 47
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263f39a296ccd8820800000000000000
+      internalID: 2922216485291291490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_69
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 35
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa0efff05c0de8b0800000000000000
+      internalID: -5121423659218629902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_70
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 18
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23c39d08bef55730800000000000000
+      internalID: 3987373111561667375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprite_cloisters_shine_71
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 0
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797fcaee0cf7afc30800000000000000
+      internalID: 4393964853068101527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sprite_cloisters_shine_0: -8936930272807802345
+      sprite_cloisters_shine_1: 6049298945864954036
+      sprite_cloisters_shine_10: 6821404392382858658
+      sprite_cloisters_shine_11: -3730392517265507026
+      sprite_cloisters_shine_12: -7809547283300168540
+      sprite_cloisters_shine_13: 9144332368332651805
+      sprite_cloisters_shine_14: 4280141260153040720
+      sprite_cloisters_shine_15: -5960026802637644068
+      sprite_cloisters_shine_16: 6221337109934494738
+      sprite_cloisters_shine_17: -71727532855514865
+      sprite_cloisters_shine_18: 1792787294292791339
+      sprite_cloisters_shine_19: 2986065272139509179
+      sprite_cloisters_shine_2: -8666317706640821089
+      sprite_cloisters_shine_20: 1950588832158149509
+      sprite_cloisters_shine_21: 5785885315424941711
+      sprite_cloisters_shine_22: -1637001744480278731
+      sprite_cloisters_shine_23: 6968953139709944671
+      sprite_cloisters_shine_24: 7744576810375205349
+      sprite_cloisters_shine_25: 6435873871425628109
+      sprite_cloisters_shine_26: -2022677349418415744
+      sprite_cloisters_shine_27: 8747819390215112082
+      sprite_cloisters_shine_28: -7472909374702342712
+      sprite_cloisters_shine_29: -2161525820450790976
+      sprite_cloisters_shine_3: 7299206560821883938
+      sprite_cloisters_shine_30: -1074011547374234378
+      sprite_cloisters_shine_31: -2842838937382321485
+      sprite_cloisters_shine_32: 2502613579367082607
+      sprite_cloisters_shine_33: -706473590906685033
+      sprite_cloisters_shine_34: 2367972000098418994
+      sprite_cloisters_shine_35: 611636211230179406
+      sprite_cloisters_shine_36: 3363863039324011294
+      sprite_cloisters_shine_37: -5357064020483451388
+      sprite_cloisters_shine_38: -5601623362454626818
+      sprite_cloisters_shine_39: -5570158843901339375
+      sprite_cloisters_shine_4: -5835917741383778327
+      sprite_cloisters_shine_40: 5865331562411503406
+      sprite_cloisters_shine_41: 3320434134839353161
+      sprite_cloisters_shine_42: 4479817380906875725
+      sprite_cloisters_shine_43: 2185231454114393263
+      sprite_cloisters_shine_44: -4240803910726872223
+      sprite_cloisters_shine_45: 1109680136776757408
+      sprite_cloisters_shine_46: 4747149848968351413
+      sprite_cloisters_shine_47: 9169454586232476715
+      sprite_cloisters_shine_48: 3768673798571353896
+      sprite_cloisters_shine_49: 550399794764643465
+      sprite_cloisters_shine_5: -8044088544554694396
+      sprite_cloisters_shine_50: -2466859683559026041
+      sprite_cloisters_shine_51: -209778752513154975
+      sprite_cloisters_shine_52: -8962634022605404981
+      sprite_cloisters_shine_53: -4083210829464822000
+      sprite_cloisters_shine_54: -4449158000262097701
+      sprite_cloisters_shine_55: 1945268421934530537
+      sprite_cloisters_shine_56: 4043847629723976229
+      sprite_cloisters_shine_57: -2033805718912659486
+      sprite_cloisters_shine_58: 1338407261474584421
+      sprite_cloisters_shine_59: -4966207551122286252
+      sprite_cloisters_shine_6: -6085137269634143910
+      sprite_cloisters_shine_60: -554689710754770252
+      sprite_cloisters_shine_61: -559618856211402753
+      sprite_cloisters_shine_62: 767882367635497235
+      sprite_cloisters_shine_63: 6607606394287837676
+      sprite_cloisters_shine_64: 3250930714381351565
+      sprite_cloisters_shine_65: 3160841867622258190
+      sprite_cloisters_shine_66: 2773231374683207262
+      sprite_cloisters_shine_67: -1128262613921250790
+      sprite_cloisters_shine_68: 2922216485291291490
+      sprite_cloisters_shine_69: -5121423659218629902
+      sprite_cloisters_shine_7: 8077001285188622612
+      sprite_cloisters_shine_70: 3987373111561667375
+      sprite_cloisters_shine_71: 4393964853068101527
+      sprite_cloisters_shine_8: 4016307582228983913
+      sprite_cloisters_shine_9: 6538811486121678851
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

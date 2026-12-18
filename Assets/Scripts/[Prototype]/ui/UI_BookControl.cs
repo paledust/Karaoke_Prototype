@@ -7,16 +7,13 @@ namespace WhisperPrototype.UI
     
     public class UI_BookControl : MonoBehaviour
     {
-        [Header("Hint")]
-        [SerializeField] private Image hint;
-
         [Header("Book Control")]
         [SerializeField] private BookOfWhisper book;
         [SerializeField] private Button btnBookOpen;
         [SerializeField] private Button btnBookClose;
         [SerializeField] private CanvasGroup groupBookOpen;
         private CanvasGroup canvasGroup;
-        private WhisperWordData_SO pendingWhisper;
+        private WhisperData_SO pendingWhisper;
 
         void Start()
         {
@@ -35,14 +32,12 @@ namespace WhisperPrototype.UI
             PlayerWhisperingEvent.E_OnPlayerHearingNewWhisper -= HandleNewWhisper;
             PlayerWhisperingEvent.E_OnPlayerEndLeanredNewWhisper -= HandleLearningWhisper;
         }
-        void HandleNewWhisper(WhisperWordData_SO whisper)
+        void HandleNewWhisper(WhisperData_SO whisper)
         {
-            hint.gameObject.SetActive(true);
             pendingWhisper = whisper;
         }
-        void HandleLearningWhisper(WhisperWordData_SO whisper)
+        void HandleLearningWhisper(WhisperData_SO whisper)
         {
-            hint.gameObject.SetActive(false);
             pendingWhisper = null;
             btnBookClose.gameObject.SetActive(false);
             btnBookOpen.gameObject.SetActive(true);

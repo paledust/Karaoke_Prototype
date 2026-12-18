@@ -1,20 +1,22 @@
 using System.Collections;
 using CoroutineUtil;
-using SimpleAudioSystem;
 using UnityEngine;
 
 namespace WhisperPrototype
 {
     public class WhisperPlayer : MonoBehaviour
     {
-        [SerializeField] private AudioSource playingSource;
-        [SerializeField] private AudioData_SO whisperAudio;
+        [SerializeField] private WhisperVocal whisperVocal;
         [SerializeField] private Vector2 playingIntersect;
+        [SerializeField] private Vector2 durationRange;
         private CoroutineExcuter player;
-        void Start()
+        private int[] whisperPronounce;
+
+        public void StartPlaying(int[] notes)
         {
+            whisperPronounce = notes;
             player = new CoroutineExcuter(this);
-            player.Excute(coroutineCountDown());
+            player.Excute(coroutineVocal());
         }
 
         public void StopPlaying()
@@ -22,12 +24,14 @@ namespace WhisperPrototype
             player.Abort();
         }
         
-        IEnumerator coroutineCountDown()
+        IEnumerator coroutineVocal()
         {
             float delay = playingIntersect.GetRndValueWithinRange();
             yield return new WaitForSeconds(delay);
-            AudioManager.Instance.PlaySFX(playingSource, whisperAudio.name, 1);
-            player.Excute(coroutineCountDown());
+            float duration = durationRange.GetRndValueWithinRange();
+            whisperVocal.PlayNote(whisperPronounce, durationRange.GetRndValueWithinRange());
+            yield return new WaitForSeconds(duration);
+            player.Excute(coroutineVocal());
         }
     }
 }

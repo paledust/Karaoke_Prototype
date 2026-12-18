@@ -1,6 +1,5 @@
 using System.Collections;
 using DG.Tweening;
-using Febucci.UI;
 using SimpleAudioSystem;
 using UnityEngine;
 
@@ -15,8 +14,7 @@ namespace WhisperPrototype.Book
 
         [Header("Unlock Whisper Audio")]
         [SerializeField] private AudioData_SO sfxWhisperAppear;
-
-        private WhisperWordData_SO checkingWhisper;
+        private WhisperData_SO checkingWhisper;
 
         public void CleanUp()
         {
@@ -24,7 +22,7 @@ namespace WhisperPrototype.Book
             whisperRenderer.gameObject.SetActive(false);
             hintTxt.SetActive(false);
         }
-        public void PrepareForNewWhisper(WhisperWordData_SO newWhisper)
+        public void PrepareForNewWhisper(WhisperData_SO newWhisper)
         {
             vfxWhispering.gameObject.SetActive(true);
             whisperRenderer.gameObject.SetActive(true);
@@ -34,20 +32,17 @@ namespace WhisperPrototype.Book
             perRenderWhisper.dissolveStart = 0;
         }
 
-        void NoteMatchingHandler(WhisperWordData_SO whisper)
+        public void DisplayWhisperPainting(int[] notes)
         {
-            if(whisper != null && whisper == checkingWhisper)
-            {
-                perRenderWhisper.dissolveStart = 0;
-                AudioManager.Instance.PlaySFX(sfxWhisperAppear.name, 1);
-                DOTween.To(()=>perRenderWhisper.dissolveStart, x=>perRenderWhisper.dissolveStart = x, 1, 3f)
-                        .SetEase(Ease.OutQuad)
-                        .OnComplete(()=>StartCoroutine(coroutineFinishLearning()));
-            }
+            perRenderWhisper.dissolveStart = 0;
+            AudioManager.Instance.PlaySFX(sfxWhisperAppear.name, 1);
+            DOTween.To(()=>perRenderWhisper.dissolveStart, x=>perRenderWhisper.dissolveStart = x, 1, 3f)
+                    .SetEase(Ease.OutQuad)
+                    .OnComplete(()=>StartCoroutine(coroutineFinishLearning(notes)));
         }
-        IEnumerator coroutineFinishLearning()
+        IEnumerator coroutineFinishLearning(int[] notes)
         {
-            WhisperingManager.UnlockWhisper(checkingWhisper);
+            WhisperingManager.Instance.UnlockWhisper(checkingWhisper, notes);
             yield return new WaitForSeconds(0.5f);
             yield return GetComponent<BookOfWhisper>().CloseBook();
             yield return new WaitForSeconds(0.5f);

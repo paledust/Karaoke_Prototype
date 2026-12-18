@@ -154,6 +154,7 @@ namespace SimpleAudioSystem{
                 current_ambience_name = audio_name;
             }
         }
+        public void PlaySFX(AudioSource targetSource, AudioClip clip, float volumeScale) => targetSource.PlayOneShot(clip, volumeScale);
         public AudioClip PlaySFX(AudioSource targetSource, string clip_name, float volumeScale){
             if(string.IsNullOrEmpty(clip_name)) 
                 return null;

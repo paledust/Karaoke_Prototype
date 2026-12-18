@@ -7,7 +7,7 @@ namespace WhisperPrototype.Statue
     public class Statue : MonoBehaviour
     {
         [SerializeField] private AudioSource statueAudio;
-        [SerializeField] private WhisperWordData_SO whisper;
+        [SerializeField] private WhisperData_SO whisper;
         [SerializeField] private ParticleSystem vfxWhispering;
         private GameObject player;
         

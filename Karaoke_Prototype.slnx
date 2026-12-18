@@ -16,9 +16,11 @@
   <Project Path="Febucci.Attributes.Editor.csproj" />
   <Project Path="UniTask.csproj" />
   <Project Path="Assembly-CSharp-firstpass.csproj" />
+  <Project Path="DOTween.Modules.csproj" />
   <Project Path="DevBasic.TextPrinter.csproj" />
   <Project Path="DevBasic.AudioSystem.csproj" />
   <Project Path="DevBasic.GameManager.csproj" />
+  <Project Path="DevBasic.HUD.csproj" />
   <Project Path="DevBasic.SimpleSave.csproj" />
   <Project Path="Febucci.TextAnimator.TMP.Runtime.csproj" />
   <Project Path="UniTask.DOTween.csproj" />

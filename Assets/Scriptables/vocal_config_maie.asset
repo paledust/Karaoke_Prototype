@@ -20,6 +20,6 @@ MonoBehaviour:
   - {fileID: 8300000, guid: b40edd122ae1d96409510763cc7b14be, type: 3}
   - {fileID: 8300000, guid: c2bbfca5edeb7614f9ac12abd83a3a36, type: 3}
   - {fileID: 8300000, guid: aaf0bb20359b84b4b9c58a8953f21b4a, type: 3}
-  playStep: 4
-  pitchRange: {x: 0.8, y: 1.3}
+  playStep: 5
+  pitchRange: {x: 0.8, y: 1.1}
   stopAudioSource: 1

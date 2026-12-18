@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aed5c53d2137cb5439799345a666ed09, type: 3}
+  m_Name: vocal_config_church_worker
+  m_EditorClassIdentifier: Assembly-CSharp-firstpass::DialogueDemo.VocalConfig_SO
+  vocalID: 1
+  dialogueClips:
+  - {fileID: 8300000, guid: ef1b92ca99c2a914298dfef3fadc94be, type: 3}
+  - {fileID: 8300000, guid: 68b0a6d707f455847a8eece637909eb8, type: 3}
+  - {fileID: 8300000, guid: 23c513c8d98361548b7338455bb538a3, type: 3}
+  - {fileID: 8300000, guid: 468d0be7d909a104097451fa6f744311, type: 3}
+  - {fileID: 8300000, guid: 3388095e08491524082d10e08bcc5083, type: 3}
+  - {fileID: 8300000, guid: 8d5d37001a3fcfe409303e6ff9656a65, type: 3}
+  - {fileID: 8300000, guid: 4acf78070572173489f478804a270c89, type: 3}
+  - {fileID: 8300000, guid: f302d442ea2d71b4090f4532e001eaad, type: 3}
+  - {fileID: 8300000, guid: 059530e18b6fdea48b84889fd37a0461, type: 3}
+  - {fileID: 8300000, guid: d16a86c4773ae3349afec5e654998331, type: 3}
+  - {fileID: 8300000, guid: 4ecd35b264a004f4095772ffb333c1cc, type: 3}
+  - {fileID: 8300000, guid: 6aabd6de21da7bc4eb3cafc26de22e09, type: 3}
+  - {fileID: 8300000, guid: f6432e9cc2f57ab4396df1132cc9d007, type: 3}
+  - {fileID: 8300000, guid: 487a88f6b97cafe4c892d9a4deeab31f, type: 3}
+  - {fileID: 8300000, guid: 9de51bf2956e8334e9e7eed29db4a5d2, type: 3}
+  - {fileID: 8300000, guid: 6022f610b6f5f0544a21fa52269167ff, type: 3}
+  - {fileID: 8300000, guid: 8010861ab379dae49b5946cf696335ed, type: 3}
+  playStep: 1
+  pitchRange: {x: 0.9, y: 1.1}
+  stopAudioSource: 1

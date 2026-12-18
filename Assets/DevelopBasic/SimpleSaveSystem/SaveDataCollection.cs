@@ -1,7 +1,5 @@
 using System;
-using System.Collections;
 using System.Collections.Generic;
-using UnityEngine;
 
 namespace SimpleSaveSystem
 {
@@ -17,6 +15,18 @@ namespace SimpleSaveSystem
     [Serializable]
     public class SaveData
     {
-        public List<string> learnedWhisper = new List<string>();
+        public List<WhisperSaveData> learnedWhispers = new List<WhisperSaveData>();
+    }
+    [Serializable]
+    public class WhisperSaveData
+    {
+        public string whisperKey;
+        public int[] whisperNotes;
+
+        public WhisperSaveData(string whisperKey, int[] whisperNotes)
+        {
+            this.whisperKey = whisperKey;
+            this.whisperNotes = whisperNotes;
+        }
     }
 }

@@ -19,7 +19,7 @@ namespace WhisperPrototype.UI
         {
             whisperSlots[index].TriggerWhisper();
         }
-        void LearnNewWhisperHandler(WhisperWordData_SO whisper)
+        void LearnNewWhisperHandler(WhisperData_SO whisper)
         {
             for(int i=0; i<whisperSlots.Length; i++)
             {

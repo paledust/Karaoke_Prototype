@@ -3,12 +3,15 @@ using UnityEngine.InputSystem;
 using AudioAnalysis;
 using SimpleAudioSystem;
 using System.Collections;
+using WhisperPrototype.Book;
+using Cysharp.Threading.Tasks;
 
 namespace WhisperPrototype
 {
     public class PlayerInputControl : MonoBehaviour
     {
         [SerializeField] private InputAction recordingKey;
+        [SerializeField] private InputAction listenKey;
         [SerializeField] private InputAction movingKey;
 
         [Header("Movement")]
@@ -31,8 +34,12 @@ namespace WhisperPrototype
         [SerializeField] private AudioData_SO sfxBreathIn;
         [SerializeField] private AudioData_SO sfxBreathOut;
 
+        [Header("Listen Whisper")]
+        [SerializeField] private PlayerListenHandler playerListenHandler;
+
         private bool canMove;
         private bool isRecording;
+        private bool isListening;
         private bool recordingCooling;
         private float recordingTimer;
         private float speed;
@@ -59,21 +66,21 @@ namespace WhisperPrototype
         }
         void OnEnable()
         {
+            listenKey.performed += SwitchListening;
             recordingKey.performed += StartRecording;
             recordingKey.canceled += StopRecording;
             movingKey.performed += Moving;
             movingKey.canceled += Stopping;
-            recordingKey.Enable();
-            movingKey.Enable();
+            SwitchInput(true);
         }
         void OnDisable()
         {
+            listenKey.performed -= SwitchListening;
             recordingKey.performed -= StartRecording;
             recordingKey.canceled -= StopRecording;
             movingKey.performed  -= Moving;
             movingKey.canceled -= Stopping;
-            recordingKey.Disable();
-            movingKey.Disable();
+            SwitchInput(false);
         }
         void Update()
         {
@@ -89,17 +96,18 @@ namespace WhisperPrototype
             }
         }
 
-        public void LockMovement()
+        #region Input
+
+        #region Movement Event
+        void LockMovement()
         {
             canMove = false;
             Stopping(default);
         }
-        public void UnlockMovement()
+        void UnlockMovement()
         {
             canMove = true;
         }
-
-        #region Movement Event
         void Moving(InputAction.CallbackContext context)
         {
             if(!canMove)
@@ -119,8 +127,57 @@ namespace WhisperPrototype
                 spineAnimator.PlayOneShotAnimation(walkEndName, 0, idleName);
         }
         #endregion
+        
+        void SwitchInput(bool enable)
+        {
+            if(enable)
+            {
+                listenKey.Enable();
+                recordingKey.Enable();
+                movingKey.Enable();
+            }
+            else
+            {
+                listenKey.Disable();
+                recordingKey.Disable();
+                movingKey.Disable();
+            }
+        }
 
         #region Whisper Event
+        async void SwitchListening(InputAction.CallbackContext context)
+        {
+            if(!isListening)
+            {
+                isListening = true;
+                SwitchInput(false);
+                spineAnimator.PlayOneShotAnimation(chantStartName, 0, chantName);
+                if(playerListenHandler.TryListenToWhisper())
+                {
+                    PlayerWhisperingEvent.Call_OnPlayerBeginListen();
+                    LockMovement();
+                    await UniTask.WaitForSeconds(1);
+                }
+                else
+                {
+                    await UniTask.WaitForSeconds(1);
+                    isListening = false;
+                    spineAnimator.PlayOneShotAnimation(chantEndName, 0);                    
+                }
+                SwitchInput(true);
+            }
+            else
+            {
+                isListening = false;
+                SwitchInput(false);
+                PlayerWhisperingEvent.Call_OnPlayerStopListen();
+                spineAnimator.PlayOneShotAnimation(chantEndName, 0);   
+                UnlockMovement();
+                await UniTask.WaitForSeconds(1);
+                playerListenHandler.CheckCurrentListenable();
+                SwitchInput(true);
+            }
+        }
         void StartRecording(InputAction.CallbackContext context)
         {
             speed = 0;
@@ -151,6 +208,8 @@ namespace WhisperPrototype
 
             StartCoroutine(coroutineRecordingCoolDown(recordingTimer >= maxRecordingSec));
         }
+        #endregion
+        
         #endregion
 
         IEnumerator coroutineRecordingCoolDown(bool isTired)

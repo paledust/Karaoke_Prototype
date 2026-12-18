@@ -9,7 +9,7 @@ namespace WhisperPrototype.UI
         [SerializeField] private Image iconWhisper;
         public bool isAssigned {get; private set;} = false;
 
-        public void AssignWhisper(WhisperWordData_SO whisper)
+        public void AssignWhisper(WhisperData_SO whisper)
         {
             isAssigned = true;
             iconWhisper.transform.localScale = Vector3.zero;

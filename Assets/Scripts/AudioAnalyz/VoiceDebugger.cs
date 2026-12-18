@@ -8,6 +8,7 @@ public class VoiceDebugger : MonoBehaviour
 {
     [SerializeField] private AudioAnalyzer audioAnalyzer;
     [SerializeField] private BookWhisperRecorder whisperRecorder;
+    [SerializeField] private bool showGUI;
 
     [Header("Draw Line")]
     [SerializeField] private Material mat;
@@ -30,6 +31,8 @@ public class VoiceDebugger : MonoBehaviour
 
     void OnGUI()
     {
+        if(!showGUI)
+            return;
         var notes = whisperRecorder.GetNotes();
         if(notes!=null)
         {

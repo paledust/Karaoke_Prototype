@@ -8,9 +8,20 @@ namespace WhisperPrototype
     public class PlayerWhisperShortcut : MonoBehaviour
     {
         [SerializeField] private WhisperHandler whisperHandler;
+
+        [Header("Animation")]
         [SerializeField] private Animator playerAnime;
+        [SerializeField] private Renderer spineRenderer;
+        [SerializeField] private Renderer actionRenderer;
+
+        [Header("Vocal")]
         [SerializeField] private AudioSource whisperSource;
-        private const string ANIM_BOOK_TRIGGER = "UseBook";
+        [SerializeField] private WhisperVocal[] whisperVocals;
+
+        [Header("VFX")]
+        [SerializeField] private ParticleSystem m_voice;
+
+        private const string ANIM_WHISPER_BOOL = "IsChanting";
         
         void Update()
         {
@@ -35,16 +46,30 @@ namespace WhisperPrototype
             if(WhisperingManager.IsWhisperValidAt(index))
             {
                 var whisper = WhisperingManager.GetLearnedWhisper(index);
-                AudioManager.Instance.PlaySFX(whisperSource, whisper.GetClipPlayerKey(), .25f);
-                playerAnime.SetTrigger(ANIM_BOOK_TRIGGER);
                 StartCoroutine(coroutineCastWhisper(whisper));
                 PlayerWhisperingEvent.Call_OnPlayerUseWhisperAtIndex(index);
+                foreach(var vocal in whisperVocals)
+                {
+                    vocal.PlayNote(whisper.whisperNotes, whisper.whisperLength);
+                }
             }
         }
-        IEnumerator coroutineCastWhisper(WhisperWordData_SO whisper)
+        IEnumerator coroutineCastWhisper(Whisper whisper)
         {
-            yield return new WaitForSeconds(1f);
-            whisperHandler.TryCastWhisper(whisper);
+            playerAnime.SetBool(ANIM_WHISPER_BOOL, true);
+            spineRenderer.enabled = false;
+            actionRenderer.enabled = true;
+            m_voice.Play();
+
+            AudioManager.Instance.PlaySFX(whisperSource, whisper.whisperClip, .25f);
+            yield return new WaitForSeconds(whisper.whisperLength);
+
+            playerAnime.SetBool(ANIM_WHISPER_BOOL, false);
+            spineRenderer.enabled = true;
+            actionRenderer.enabled = false;
+            m_voice.Stop();
+
+            whisperHandler.TryCastWhisper(whisper.whisperKey);
         }
     }
 }

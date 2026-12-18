@@ -202,10 +202,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c14038f7511e904085b61f5c567ef43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BookOfWhisper
-  playerInput: {fileID: 0}
   bookWhisperDisplayer: {fileID: 4548929727339372791}
   bookWhisperRecorder: {fileID: 2865957910759933835}
   animeBook: {fileID: 5677756598036695349}
+  text_desc: {fileID: 4136721443426512367}
+  text_desc_gold: {fileID: 8930294697679852061}
 --- !u!114 &4548929727339372791
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -240,7 +241,7 @@ MonoBehaviour:
   sampleRate: 20
   maxSilenceTolerence: 0.2
   recordingState: 0
-  txtAnimator: {fileID: 5376275556223627908}
+  txtAnimator: {fileID: 7111217216420865459}
   txt: {fileID: 8930294697679852061}
 --- !u!114 &7355411898609734557
 MonoBehaviour:
@@ -406,7 +407,7 @@ GameObject:
   - component: {fileID: 1333739895375128240}
   - component: {fileID: 4671687639169492277}
   - component: {fileID: 8930294697679852061}
-  - component: {fileID: 5376275556223627908}
+  - component: {fileID: 7111217216420865459}
   m_Layer: 0
   m_Name: txt_desc_gold
   m_TagString: Untagged
@@ -502,8 +503,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: <size=3>They</size> will wipe away every tear from their eyes, and <color=#7F5C68>death</color>
-    shall be no more.
+  m_text: Ah fe oo...ta te
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5688710d4244ad84a86e77bc555df4ea, type: 2}
   m_sharedMaterial: {fileID: 4436462581375234535, guid: 5688710d4244ad84a86e77bc555df4ea, type: 2}
@@ -530,8 +530,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 2
-  m_fontSizeBase: 2
+  m_fontSize: 3.5
+  m_fontSizeBase: 3.5
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -578,7 +578,7 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_renderer: {fileID: 4671687639169492277}
   m_maskType: 0
---- !u!114 &5376275556223627908
+--- !u!114 &7111217216420865459
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -593,9 +593,8 @@ MonoBehaviour:
   typewriterStartsAutomatically: 0
   animationLoop: 0
   timeScale: 0
-  _text: <size=3>They</size> will wipe away every tear from their eyes, and <color=#7F5C68>death</color>
-    shall be no more.
-  useDynamicScaling: 0
+  _text: Ah fe oo...ta te
+  useDynamicScaling: 1
   referenceFontSize: 10
   isResettingTimeOnNewText: 1
   useDefaultDatabases: 1
@@ -606,7 +605,8 @@ MonoBehaviour:
   databaseActions: {fileID: 11400000, guid: d7c864a0b4aa23440981d1cd3cd41f51, type: 2}
   defaultAppearancesTags:
   - fade
-  defaultDisappearancesTags: []
+  defaultDisappearancesTags:
+  - fade
   defaultBehaviorsTags: []
   defaultTagsMode: 0
 --- !u!1 &2065447069813902031
@@ -643,7 +643,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -2.05}
+  m_AnchoredPosition: {x: 0, y: -1.7}
   m_SizeDelta: {x: 3, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &9183587867622847185
@@ -1563,8 +1563,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: <size=3>They</size> will wipe away every tear from their eyes, and <color=#7F5C68>death</color>
-    shall be no more.
+  m_text: Ah fe oo...ta te
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5688710d4244ad84a86e77bc555df4ea, type: 2}
   m_sharedMaterial: {fileID: 4436462581375234535, guid: 5688710d4244ad84a86e77bc555df4ea, type: 2}
@@ -1591,8 +1590,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 2
-  m_fontSizeBase: 2
+  m_fontSize: 3.5
+  m_fontSizeBase: 3.5
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1664,8 +1663,8 @@ Transform:
   m_GameObject: {fileID: 7533958119999686896}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
+  m_LocalPosition: {x: 0, y: 0.12, z: 0}
+  m_LocalScale: {x: 0.92, y: 0.92, z: 0.92}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 737310538143376495}

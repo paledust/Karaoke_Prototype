@@ -6,16 +6,15 @@ namespace WhisperPrototype
     {
         [SerializeField] private Transform castRoot;
         [SerializeField] private float castRadius;
-        [SerializeField] private bool unlockAllWhisper = false;
 
-        public WhisperWordData_SO DecodeWhisperFromNote(int[] notes)
+        public bool TryCastWhisper(string whisperKey)
         {
-            var whisper = WhisperingManager.GetWhisper(notes);
-            return whisper;
+            var data = WhisperingManager.FindWhisper(whisperKey);
+            return TryCastWhisper(data);
         }
-        public bool TryCastWhisper(WhisperWordData_SO whisper)
+        public bool TryCastWhisper(WhisperData_SO whisper)
         {
-            if(unlockAllWhisper || WhisperingManager.HasLearnedWhisper(whisper))
+            if(WhisperingManager.HasLearnedWhisper(whisper))
             {
                 var effect = whisper.GetWhisperEffect();
                 effect.InitializeWhisper(this, castRoot.position, castRadius);
@@ -24,7 +23,7 @@ namespace WhisperPrototype
             }
             return false;
         }
-        public void HearingWhisper(WhisperWordData_SO whisper)
+        public void HearingWhisper(WhisperData_SO whisper)
         {
             if(!WhisperingManager.HasLearnedWhisper(whisper))
             {

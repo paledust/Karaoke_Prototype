@@ -1,0 +1,17 @@
+{
+    "name": "DevBasic.HUD",
+    "rootNamespace": "",
+    "references": [
+        "GUID:4e4f042045037da46a51ea65025cc4ee",
+        "GUID:166aa3d4e51abbd4b92286cd30ce5e93"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
