@@ -6,6 +6,12 @@ namespace Simple_HUD
 {
     public class HUD_Icon : MonoBehaviour, IHUD
     {
+        public class HUD_Icon_Param : HUD_Param
+        {
+            internal Sprite iconSprite;
+            internal GameObject parent;
+            internal bool lockToRoot = true;
+        }
         [SerializeField] private Image imgIcon;
 
         private bool lockToRoot = false;

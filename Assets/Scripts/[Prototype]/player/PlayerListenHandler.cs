@@ -1,3 +1,4 @@
+using Simple_HUD;
 using UnityEngine;
 
 namespace WhisperPrototype
@@ -8,10 +9,12 @@ namespace WhisperPrototype
         void OnListenableInRange();
         void OnListenableOutOfRange();
         void OnListenableBeenListened();
+        void OnListenableStopListened();
     }
 
     public class PlayerListenHandler : MonoBehaviour
     {
+        [SerializeField] private Transform hud_root;
         private IListenable currentListenable = null;
         public void HandleListenableInRange(IListenable listenable)
         {
@@ -38,12 +41,19 @@ namespace WhisperPrototype
             if(currentListenable!=null)
             {
                 currentListenable.OnListenableBeenListened();
+                HUDManager.Instance.GetHUDComponent<HUD_Operation_Component>().Call_HUD_Operation(hud_root.position);
                 return true;
             }
-            else
+            return false;
+        }
+        public bool TryStopListen()
+        {
+            if(currentListenable!=null)
             {
-                return false;
+                currentListenable.OnListenableStopListened();
+                return true;
             }
+            return false;
         }
         public IListenable GetCurrentlistenable() => currentListenable;
     }

@@ -24,15 +24,17 @@ namespace WhisperPrototype
         [SerializeField] private string key;
         [SerializeField, TextArea] private string whisperPronounce;
         [SerializeField] private Sprite icon;
-        [SerializeField] private AudioDataClip_SO whisperClip;
+        [SerializeField] private Sprite symbol;
         [SerializeField] private AudioDataClip_SO whisperClipPlayer;
+        [SerializeField] private AudioData_SO whisperClipMaie;
         [SerializeField] private WhisperEffectData_SO whisperEffectData;
         
         public WhisperEffect GetWhisperEffect()=>whisperEffectData.GetWhisperEffect();
         public void AssignClipToPlayerAudioData(AudioClip clip) => whisperClipPlayer.AssignClip(clip);
-        public string GetClipKey()=>whisperClip.name;
         public string GetKey()=>key;
+        public string GetMaieClip()=>whisperClipMaie.name;
         public string GetPronounce()=>whisperPronounce;
         public Sprite GetIcon()=>icon;
+        public Sprite GetSymbol()=>symbol;
     }
 }

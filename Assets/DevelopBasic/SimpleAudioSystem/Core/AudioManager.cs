@@ -13,6 +13,7 @@ namespace SimpleAudioSystem{
     [Header("Audio source")]
         [SerializeField] private AudioSource sfx_trigger;
         [SerializeField] private AudioSource sfx_UI;
+        [SerializeField] private AudioSource sfx_god;
         [SerializeField] private AudioSource ambience_loop;
         [SerializeField] private AudioSource music_loop;
     [Header("Audio mixer")]
@@ -165,6 +166,7 @@ namespace SimpleAudioSystem{
                 Debug.LogAssertion($"No Clip found:{clip_name}");
             return clip;
         }
+        public void PlayGodSFX(AudioClip clip, float volumeScale) => PlaySFX(sfx_god, clip, volumeScale);
         public AudioClip PlaySFXUI(string clip_name, float volumeScale) => PlaySFX(sfx_UI, clip_name, volumeScale);
         public AudioClip PlaySFX(string clip_name, float volumeScale) => PlaySFX(sfx_trigger, clip_name, volumeScale);
         

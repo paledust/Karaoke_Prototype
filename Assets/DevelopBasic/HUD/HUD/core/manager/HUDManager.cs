@@ -4,6 +4,7 @@ using System;
 
 namespace Simple_HUD
 {
+    public class HUD_Param{}
     public class HUDManager : Singleton<HUDManager>
     {
         [Header("配置")]

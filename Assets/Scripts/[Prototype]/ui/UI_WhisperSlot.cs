@@ -12,17 +12,17 @@ namespace WhisperPrototype.UI
         public void AssignWhisper(WhisperData_SO whisper)
         {
             isAssigned = true;
-            iconWhisper.transform.localScale = Vector3.zero;
+            iconWhisper.color = new Color(1,1,1,0);
             iconWhisper.gameObject.SetActive(true);
-            iconWhisper.sprite = whisper.GetIcon();
-            iconWhisper.transform.DOKill();
-            iconWhisper.transform.DOScale(Vector3.one, 0.5f).SetEase(Ease.OutBack);
+            iconWhisper.sprite = whisper.GetSymbol();
+            iconWhisper.DOKill();
+            iconWhisper.DOFade(1, 2f);
         }
         public void TriggerWhisper()
         {
             iconWhisper.transform.localScale = Vector3.one;
             iconWhisper.transform.DOKill();
-            iconWhisper.transform.DOPunchScale(Vector3.one * 0.5f, 0.5f).SetEase(Ease.OutBack);
+            iconWhisper.transform.DOPunchScale(Vector3.one * 0.5f, 2f, 1);
         }
     }
 }

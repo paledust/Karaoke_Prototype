@@ -34,17 +34,18 @@ namespace WhisperPrototype
     #region Save
         public void RestoreState(SaveData state)
         {
-            var learnedWhispers = state.learnedWhispers;
-            for(int i=0; i<learnedWhispers.Count; i++)
+            var tempWhispers = state.learnedWhispers;
+            for(int i=0; i<tempWhispers.Count; i++)
             {
-                var whisperKey = learnedWhispers[i].whisperKey;
-                var data = whisperWordsCollection.GetDataByKey(learnedWhispers[i].whisperKey);
+                var whisper = tempWhispers[i];
+                var whisperKey = whisper.whisperKey;
+                var data = whisperWordsCollection.GetDataByKey(whisper.whisperKey);
                 Whisper newWhisper = null;
                 StartCoroutine(coroutineLoadWhisperClip(data.GetKey(), clip =>
                 {
-                    dictWhisper.Add(whisperKey, newWhisper = new Whisper(whisperKey, learnedWhispers[i].whisperNotes, clip));
+                    dictWhisper.Add(whisperKey, newWhisper = new Whisper(whisperKey, whisper.whisperNotes, clip));
+                    learnedWhisper.Add(newWhisper);
                 }));
-                learnedWhisper.Add(newWhisper);
                 PlayerWhisperingEvent.Call_OnPlayerLearnedNewWhisper(data);
             }
         }
@@ -53,6 +54,7 @@ namespace WhisperPrototype
             var saveWhisper = saveData.learnedWhispers;
             if(saveWhisper==null)
                 saveWhisper = new List<WhisperSaveData>();
+            saveWhisper.Clear();
             foreach(var kv in dictWhisper)
             {
                 saveWhisper.Add(new WhisperSaveData(kv.Key, kv.Value.whisperNotes));
@@ -76,6 +78,7 @@ namespace WhisperPrototype
             //Save to whisper
             var whisper = new Whisper(whisperData.GetKey(), notes, clip);
             dictWhisper.TryAdd(whisperData.GetKey(), whisper);
+            learnedWhisper.Add(whisper);
         }
     #endregion
         public static Color GetSpectrumColor(int noteIndex)
@@ -124,7 +127,13 @@ namespace WhisperPrototype
         public static WhisperData_SO FindWhisper(string whisperKey) => Instance.whisperWordsCollection.GetDataByKey(whisperKey);
         public static Whisper GetLearnedWhisper(int index) => Instance.learnedWhisper[index];
         public static bool HasLearnedWhisper(WhisperData_SO whisperData)=>Instance.dictWhisper.ContainsKey(whisperData.GetKey());
-        public static bool IsWhisperValidAt(int index) => Instance.learnedWhisper.Count>index && Instance.learnedWhisper[index]!=null;
+        public static bool IsWhisperValidAt(int index)
+        {
+            Debug.LogWarning(Instance.learnedWhisper.Count);
+            Debug.LogWarning(Instance.learnedWhisper[index]==null);
+            bool isValid = Instance.learnedWhisper.Count>index && Instance.learnedWhisper[index]!=null;
+            return isValid;
+        } 
 
         IEnumerator coroutineLoadWhisperClip(string whisperKey, Action<AudioClip> callback)
         {

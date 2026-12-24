@@ -181,6 +181,7 @@ MonoBehaviour:
   audioCollection: {fileID: 11400000, guid: f41118d15e37db541bcf4a877000473c, type: 2}
   sfx_trigger: {fileID: 70258621617920145}
   sfx_UI: {fileID: 8979206854398742487}
+  sfx_god: {fileID: 8633218571844477045}
   ambience_loop: {fileID: 5275165435782480257}
   music_loop: {fileID: 5275165436332487226}
   mainMixer: {fileID: 24100000, guid: f6c02be646bcea74fbaf33509a868ee4, type: 2}

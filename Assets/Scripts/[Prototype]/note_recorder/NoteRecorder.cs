@@ -105,7 +105,7 @@ namespace WhisperPrototype
         {
             recordingSource.Stop();
             var recordingClip = RecordManager.Instance.BeginRecording(5);
-            while (!(Microphone.GetPosition(device) > 0.02f)) {}
+            while (!(Microphone.GetPosition(device) > 0.1f)) {}
             recordingSource.clip = recordingClip;
             recordingSource.loop = true;
             recordingSource.Play();

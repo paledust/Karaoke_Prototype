@@ -17,20 +17,17 @@ namespace WhisperPrototype.UI
         }
         void Start()
         {
+            PlayerWhisperingEvent.E_OnHearNewWhisperKey += HandleNewWhisper;
         }
         void OnDestroy()
         {
+            PlayerWhisperingEvent.E_OnHearNewWhisperKey -= HandleNewWhisper;
         }
-        void HandleNewWhisper(WhisperData_SO whisper)
+        void HandleNewWhisper()
         {
             groupBookHint.DOFade(1, 0.5f);
             bookAnimation.Stop();
             bookAnimation.Play();
-        }
-        void HandleLearningWhisper(WhisperData_SO whisper)
-        {
-            groupBookHint.DOFade(0, 0.5f);
-            bookAnimation.Stop();
         }
     }
 }

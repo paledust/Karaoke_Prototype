@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 4599710767960646107}
   - component: {fileID: 3662143480103958575}
   - component: {fileID: 4725885894566608453}
+  - component: {fileID: 6571423773013689755}
   m_Layer: 5
   m_Name: hud_game
   m_TagString: Untagged
@@ -111,3 +112,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: NewAssembly::Simple_HUD.HUD_IconComponent
   iconPrefab: {fileID: 4129813118406384829, guid: 66a99068133ba0e4aa3ef148f6670d0a, type: 3}
+--- !u!114 &6571423773013689755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3042804964545496392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c00d11996fae749ad11d117c4e3ed8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WhisperPrototype.HUD_Operation_Component
+  operationPrefab: {fileID: 1857784672179691492, guid: c8d1aed3b99fc5547a0fa0a96c47ce11, type: 3}

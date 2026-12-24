@@ -206,6 +206,7 @@ MonoBehaviour:
   bookWhisperRecorder: {fileID: 2865957910759933835}
   animeBook: {fileID: 5677756598036695349}
   text_desc: {fileID: 4136721443426512367}
+  txt_desc_animator: {fileID: 3751521497208246485}
   text_desc_gold: {fileID: 8930294697679852061}
 --- !u!114 &4548929727339372791
 MonoBehaviour:
@@ -237,9 +238,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WhisperPrototype.Recorder.WhisperRecorder
   audioAnalyzer: {fileID: 5610577700472279837}
-  volumeGate: 0.05
-  sampleRate: 20
-  maxSilenceTolerence: 0.2
+  volumeGate: 0.01
+  sampleRate: 10
+  maxSilenceTolerence: 0.5
   recordingState: 0
   txtAnimator: {fileID: 7111217216420865459}
   txt: {fileID: 8930294697679852061}
@@ -503,7 +504,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Ah fe oo...ta te
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5688710d4244ad84a86e77bc555df4ea, type: 2}
   m_sharedMaterial: {fileID: 4436462581375234535, guid: 5688710d4244ad84a86e77bc555df4ea, type: 2}
@@ -1468,6 +1469,7 @@ GameObject:
   - component: {fileID: 8070571368978164468}
   - component: {fileID: 7810411154445217225}
   - component: {fileID: 4136721443426512367}
+  - component: {fileID: 3751521497208246485}
   m_Layer: 0
   m_Name: txt_desc
   m_TagString: Untagged
@@ -1563,7 +1565,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Ah fe oo...ta te
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5688710d4244ad84a86e77bc555df4ea, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: bde9fea5586841f40a83441dcdf3a1ec, type: 2}
@@ -1638,6 +1640,37 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_renderer: {fileID: 7810411154445217225}
   m_maskType: 0
+--- !u!114 &3751521497208246485
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7061218970111414628}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8ace8ced0e81c847968cdca0aeda757, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Febucci.TextAnimator.TMP.Runtime::Febucci.UI.TextAnimator_TMP
+  typewriterStartsAutomatically: 0
+  animationLoop: 0
+  timeScale: 0
+  _text: Ah fe oo...ta te
+  useDynamicScaling: 1
+  referenceFontSize: 10
+  isResettingTimeOnNewText: 1
+  useDefaultDatabases: 1
+  databaseBehaviors: {fileID: 11400000, guid: 7c53fcef036930d4c9748250f42f8358, type: 2}
+  databaseAppearances: {fileID: 11400000, guid: 7914ef8cacb2a6b4db7ea57fc9cafbc7, type: 2}
+  useDefaultStyleSheet: 1
+  styleSheet: {fileID: 0}
+  databaseActions: {fileID: 11400000, guid: d7c864a0b4aa23440981d1cd3cd41f51, type: 2}
+  defaultAppearancesTags:
+  - fade
+  defaultDisappearancesTags:
+  - fade
+  defaultBehaviorsTags: []
+  defaultTagsMode: 0
 --- !u!1 &7533958119999686896
 GameObject:
   m_ObjectHideFlags: 0

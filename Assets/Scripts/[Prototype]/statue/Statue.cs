@@ -13,7 +13,6 @@ namespace WhisperPrototype.Statue
         public void PlayWhisper()
         {
             vfxWhispering.Play();
-            AudioManager.Instance.PlaySFX(statueAudio, whisper.GetClipKey(), 1);
         }
         public void AdjustVolume(float targetVolume, float duration)
         {

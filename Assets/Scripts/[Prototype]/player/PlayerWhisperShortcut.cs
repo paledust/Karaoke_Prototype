@@ -15,7 +15,7 @@ namespace WhisperPrototype
         [SerializeField] private Renderer actionRenderer;
 
         [Header("Vocal")]
-        [SerializeField] private WhisperVocal whisperVocals;
+        [SerializeField] private AudioSource vocalSource;
 
         [Header("VFX")]
         [SerializeField] private ParticleSystem m_voice;
@@ -47,7 +47,9 @@ namespace WhisperPrototype
                 var whisper = WhisperingManager.GetLearnedWhisper(index);
                 StartCoroutine(coroutineCastWhisper(whisper));
                 PlayerWhisperingEvent.Call_OnPlayerUseWhisperAtIndex(index);
-                whisperVocals.PlayNote(whisper.whisperNotes, whisper.whisperLength);
+                //@Prototype code
+                AudioManager.Instance.PlaySFX(vocalSource, "sfxgroup_comfort_maie",1);
+                AudioManager.Instance.PlayGodSFX(whisper.whisperClip, 1);
             }
         }
         IEnumerator coroutineCastWhisper(Whisper whisper)

@@ -94,8 +94,8 @@ namespace WhisperPrototype.Book
         public void StartRecording()
         {
             recordingSource.Stop();
-            var recordingClip = RecordManager.Instance.BeginRecording(10);
-            while (!(Microphone.GetPosition(device) > 0.02f)) {}
+            var recordingClip = RecordManager.Instance.BeginRecording(5);
+            while (!(Microphone.GetPosition(device) > 0.05f)) {}
             recordingSource.clip = recordingClip;
             recordingSource.loop = true;
             recordingSource.Play();
@@ -116,9 +116,7 @@ namespace WhisperPrototype.Book
                 listNotes.Clear();
 
                 if(txtAnimator.maxVisibleCharacters >= txtAnimator.CharactersCount)
-                {
                     return pendingNotes;
-                }
                 return null;
             }
             else

@@ -2,15 +2,12 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using AudioAnalysis;
 using SimpleAudioSystem;
-using System.Collections;
-using WhisperPrototype.Book;
 using Cysharp.Threading.Tasks;
 
 namespace WhisperPrototype
 {
     public class PlayerInputControl : MonoBehaviour
     {
-        [SerializeField] private InputAction recordingKey;
         [SerializeField] private InputAction listenKey;
         [SerializeField] private InputAction movingKey;
 
@@ -38,9 +35,7 @@ namespace WhisperPrototype
         [SerializeField] private PlayerListenHandler playerListenHandler;
 
         private bool canMove;
-        private bool isRecording;
         private bool isListening;
-        private bool recordingCooling;
         private float recordingTimer;
         private float speed;
 
@@ -54,21 +49,15 @@ namespace WhisperPrototype
         private const string chantName = "listen";
         private const string chantStartName = "listen_start";
         private const string chantEndName = "listen_end";
-        private const string tiredStartName = "tired_start";
-        private const string tiredName = "tired";
-        private const string tiredEndName = "sit_end";
     #endregion
 
         void Awake()
         {
             canMove = true;
-            isRecording = false;
         }
         void OnEnable()
         {
             listenKey.performed += SwitchListening;
-            recordingKey.performed += StartRecording;
-            recordingKey.canceled += StopRecording;
             movingKey.performed += Moving;
             movingKey.canceled += Stopping;
             SwitchInput(true);
@@ -76,8 +65,6 @@ namespace WhisperPrototype
         void OnDisable()
         {
             listenKey.performed -= SwitchListening;
-            recordingKey.performed -= StartRecording;
-            recordingKey.canceled -= StopRecording;
             movingKey.performed  -= Moving;
             movingKey.canceled -= Stopping;
             SwitchInput(false);
@@ -85,15 +72,6 @@ namespace WhisperPrototype
         void Update()
         {
             transform.position += speed * Vector3.right * Time.deltaTime * moveSpeed;
-
-            if(isRecording)
-            {
-                recordingTimer += Time.deltaTime;
-                if(recordingTimer >= maxRecordingSec)
-                {
-                    StopRecording(default);
-                }
-            }
         }
 
         #region Input
@@ -133,13 +111,11 @@ namespace WhisperPrototype
             if(enable)
             {
                 listenKey.Enable();
-                recordingKey.Enable();
                 movingKey.Enable();
             }
             else
             {
                 listenKey.Disable();
-                recordingKey.Disable();
                 movingKey.Disable();
             }
         }
@@ -173,58 +149,14 @@ namespace WhisperPrototype
                 PlayerWhisperingEvent.Call_OnPlayerStopListen();
                 spineAnimator.PlayOneShotAnimation(chantEndName, 0);   
                 UnlockMovement();
+                playerListenHandler.TryStopListen();
                 await UniTask.WaitForSeconds(.75f);
                 playerListenHandler.CheckCurrentListenable();
                 SwitchInput(true);
             }
         }
-        void StartRecording(InputAction.CallbackContext context)
-        {
-            speed = 0;
-            if(isRecording || recordingCooling)
-                return;
-            isRecording = true;
-            //Record with Audio Source
-            noteRecorder.BeginRecording(analyzer);
-            //Change Animation
-            spineAnimator.PlayOneShotAnimation(chantStartName, 0, chantName);
-
-            PlayerWhisperingEvent.Call_OnPlayerStartWhispering(analyzer);
-            AudioManager.Instance.PlaySFX(sfxBreathIn.name, 0.5f);
-
-            LockMovement();
-        }
-        void StopRecording(InputAction.CallbackContext context)
-        {
-            if(!isRecording)
-                return;
-            isRecording = false;
-            noteRecorder.EndRecording();
-            //Change Animation
-            spineAnimator.PlayOneShotAnimation(chantEndName, 0, idleName);
-
-            PlayerWhisperingEvent.Call_OnPlayerStopWhispering();
-            AudioManager.Instance.PlaySFX(sfxBreathOut.name, 0.5f);
-
-            StartCoroutine(coroutineRecordingCoolDown(recordingTimer >= maxRecordingSec));
-        }
         #endregion
         
         #endregion
-
-        IEnumerator coroutineRecordingCoolDown(bool isTired)
-        {
-            recordingCooling = true;
-            if(isTired)
-                spineAnimator.PlayOneShotAnimation(tiredStartName, 0, tiredName);
-
-            yield return new WaitForSeconds(isTired?recordingBreakCoolDown:recordingCoolDown);
-            recordingTimer = 0;
-            if(isTired)
-                spineAnimator.PlayOneShotAnimation(tiredEndName, 0, idleName);
-
-            recordingCooling = false;
-            UnlockMovement();
-        }   
     }
 }

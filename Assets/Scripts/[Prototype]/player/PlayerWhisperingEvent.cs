@@ -18,5 +18,7 @@ namespace WhisperPrototype
         public static void Call_OnPlayerStopListen() => E_OnPlayerStopListen?.Invoke();
         public static event Action<bool> E_OnWhisperDetected;
         public static void Call_OnWhisperDetected(bool isDetected) => E_OnWhisperDetected?.Invoke(isDetected);
+        public static event Action E_OnHearNewWhisperKey;
+        public static void Call_OnHearNewWhisperKey()=>E_OnHearNewWhisperKey?.Invoke();
     }
 }
