@@ -1,3 +1,4 @@
+using DG.Tweening;
 using Simple_HUD;
 using UnityEngine;
 
@@ -5,13 +6,20 @@ namespace WhisperPrototype
 {
     public class HUD_Operation : MonoBehaviour, IHUD
     {
+        [SerializeField] private CanvasGroup canvasGroup;
+        void Awake()
+        {
+            canvasGroup.alpha = 0;
+        }
         public void Init()
         {
-            gameObject.SetActive(true);
+            canvasGroup.DOKill();
+            canvasGroup.DOFade(1, 0.5f);
         }
         public void Hide()
         {
-            gameObject.SetActive(false);
+            canvasGroup.DOKill();
+            canvasGroup.DOFade(0, 0.5f);
         }
     }
 }

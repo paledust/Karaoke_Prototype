@@ -10,7 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 2258023398202662951}
   - component: {fileID: 1857784672179691492}
-  m_Layer: 5
+  - component: {fileID: 7173671290448619264}
+  m_Layer: 7
   m_Name: hud_listening_operation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51,6 +52,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b68212198164c54ca6fb29b2f5e1e95, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WhisperPrototype.HUD_Operation
+  canvasGroup: {fileID: 7173671290448619264}
+--- !u!225 &7173671290448619264
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7108307213704680609}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 0
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1001 &464820654478730605
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -7,7 +7,9 @@ namespace WhisperPrototype
     public class ListenControl : MonoBehaviour
     {
         [SerializeField] private Volume whisperModeVolume;
+        [SerializeField] private Volume whisperUIVolume;
         [SerializeField] private ParticleSystem vfx_whisper_detected;
+        private Sequence whisperSeq;
 
         void Awake()
         {
@@ -36,10 +38,16 @@ namespace WhisperPrototype
         {
             FadeVolume(0, 0.5f);
         }
-        Tween FadeVolume(float targetValue, float duration)
+        Sequence FadeVolume(float targetValue, float duration)
         {
-            DOTween.Kill(this);
-            return DOTween.To(()=>whisperModeVolume.weight, x=>whisperModeVolume.weight=x, targetValue, duration).SetId(this);
+            if(whisperSeq == null)
+            {
+                whisperSeq = DOTween.Sequence();
+            }
+            whisperSeq.Kill();
+            whisperSeq.Append(DOTween.To(()=>whisperModeVolume.weight, x=>whisperModeVolume.weight=x, targetValue, duration))
+                      .Append(DOTween.To(()=>whisperUIVolume.weight, x=>whisperUIVolume.weight=x, targetValue, duration));
+            return whisperSeq;
         }
     }
 }

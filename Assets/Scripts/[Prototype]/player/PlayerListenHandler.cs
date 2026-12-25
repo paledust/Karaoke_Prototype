@@ -50,6 +50,7 @@ namespace WhisperPrototype
         {
             if(currentListenable!=null)
             {
+                HUDManager.Instance.GetHUDComponent<HUD_Operation_Component>().Close_HUD_Operation();
                 currentListenable.OnListenableStopListened();
                 return true;
             }

@@ -72,3 +72,6 @@ MonoBehaviour:
   m_Active: 1
   m_Material: {fileID: 2100000, guid: 3ec71f948e4508e43a9c0c22f1b4fed7, type: 2}
   maskShader: {fileID: 4800000, guid: 7b5f8d64af3ea27428d5a330d0c1b4d0, type: 3}
+  includeLayer:
+    serializedVersion: 2
+    m_Bits: 1
